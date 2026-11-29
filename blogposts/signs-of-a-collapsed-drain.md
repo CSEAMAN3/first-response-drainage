@@ -66,7 +66,7 @@ Changes in soil moisture, settlement and movement within the surrounding ground 
 
 In areas with shrinkable clay soils, prolonged dry weather followed by wetter conditions can contribute to changes in ground movement.
 
-Our guide to [how summer drought can affect older drainage systems](/blog/how-summer-drought-can-affect-older-drainage-systems) explains how these changing conditions can affect underground pipework.
+Our guide to [how hot weather can affect older drainage systems](/blog/how-hot-weather-can-affect-older-drainage-systems) explains how these changing conditions can affect underground pipework.
 
 ### Tree Root Intrusion
 
@@ -203,7 +203,7 @@ This can help identify:
 
 If the camera cannot travel beyond a particular point, further investigation may be necessary to determine the nature and extent of the obstruction.
 
-Our guide to [what a CCTV drain survey is and when you need one](/blog/what-is-a-cctv-drain-survey-and-when-do-you-need-one) explains the inspection process in more detail.
+Our guide to [what a CCTV drain survey is and when you need one](/blog/what-is-a-cctv-drain-survey) explains the inspection process in more detail.
 
 ### Sonde and Drain Tracing
 
@@ -317,9 +317,9 @@ Identifying the problem before recommending the solution helps avoid unnecessary
 
 If you're experiencing recurring drainage problems or suspect damage to your underground pipework, you may also find these articles useful:
 
-- [What Is a CCTV Drain Survey and When Do You Need One?](/blog/what-is-a-cctv-drain-survey-and-when-do-you-need-one)
+- [What Is a CCTV Drain Survey and When Do You Need One?](/blog/what-is-a-cctv-drain-survey)
 - [Tree Roots in Drains: Signs, Causes and How They're Removed](/blog/tree-roots-in-drains)
-- [How Summer Drought Can Affect Older Drainage Systems](/blog/how-summer-drought-can-affect-older-drainage-systems)
+- [How Hot Weather Can Affect Older Drainage Systems](/blog/how-hot-weather-can-affect-older-drainage-systems)
 - [How Heavy Rain Can Affect Your Drains](/blog/how-heavy-rain-can-affect-your-drains)
 - [Who Is Responsible for Blocked Drains?](/blog/who-is-responsible-for-blocked-drains)
 
