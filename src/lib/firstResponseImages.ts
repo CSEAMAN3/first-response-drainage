@@ -84,6 +84,12 @@ export const firstResponseImages = {
     width: 1254,
     height: 836,
   },
+  collapsedDrain: {
+    src: "collapseddrainage_udofn7.webp",
+    alt: "Damaged underground drainage pipe showing structural deterioration and a partial collapse",
+    width: 1254,
+    height: 836,
+  },
   summerDroughtDrainage: {
     src: "water-jetting-drain_zjujh6.jpg",
     alt: "Drianage Engineer using high pressure water jetting in small open drain during hot weather",
