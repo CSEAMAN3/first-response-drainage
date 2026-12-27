@@ -126,7 +126,10 @@ export default function ServicesCards() {
             }}
             className="snap-start shrink-0 w-[70vw] sm:w-[50vw] md:w-[38vw] lg:w-[34vw] max-w-96 bg-fr-primary/5 rounded-sm overflow-hidden relative group"
           >
-            <Link href={`/drainage-services/${s.slug}`}>
+            <Link
+              href={`/drainage-services/${s.slug}`}
+              aria-labelledby={`service-card-${s.slug}`}
+            >
               <div className="relative h-50 w-full overflow-hidden">
                 <CloudinaryOptImage
                   {...Images[s.carousel.photo]}
@@ -139,13 +142,16 @@ export default function ServicesCards() {
                 />
               </div>
 
-              <div className="px-4 pt-8 pb-32 relative">
-                <h3 className="font-bold text-lg text-fr-primary mb-4 tracking-tight">
+              <div className="px-4 pt-8 pb-32">
+                <h3
+                  className="font-bold text-lg text-fr-primary mb-2 tracking-tight min-h-[2lh] leading-6"
+                  id={`service-card-${s.slug}`}
+                >
                   {s.service}
                 </h3>
                 <p className="mb-8">{s.carousel.paragraph}</p>
 
-                <div className="absolute top-48">
+                <div className="absolute bottom-20">
                   <p className="font-bold text-fr-accent-one-dark text-sm">
                     {s.carousel.price}
                   </p>

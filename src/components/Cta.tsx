@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { FaPhoneAlt } from "react-icons/fa";
 
 interface CtaProps {
   heading: string;
@@ -9,47 +10,59 @@ interface CtaProps {
 export default function Cta({ heading, paragraph, classes }: CtaProps) {
   return (
     <section
-      className={`${
+      aria-labelledby="cta-heading"
+      className={`px-8 py-16 md:py-24 ${
         classes ? "bg-fr-primary" : "bg-fr-white"
-      } px-8 py-16 md:py-24`}
+      }`}
     >
-      <h3
-        className={`text-center text-balance font-bold text-lg md:text-xl lg:text-2xl mb-4  tracking-tight ${
+      <h2
+        id="cta-heading"
+        className={`text-center text-balance font-bold text-lg md:text-xl lg:text-2xl mb-4 tracking-tight ${
           classes ? "text-fr-white" : "text-fr-primary"
         }`}
       >
         {heading}{" "}
         <span
-          className={`block text-2xl md:text-3xl lg:text-4xl  ${
+          className={`block text-2xl md:text-3xl lg:text-4xl ${
             classes ? "text-fr-accent-two" : "text-fr-accent-one"
           }`}
         >
-          We&#39;re Ready To Respond!
+          We&#39;re ready to respond!
         </span>
-      </h3>
+      </h2>
+
       <p
-        className={`font-light md:text-lg text-center text-balance max-w-[80ch] mx-auto mb-8 ${
+        className={`font-light md:text-lg text-center text-pretty max-w-[65ch] mx-auto mb-8 ${
           classes ? "text-fr-white" : "text-fr-primary-dark"
         }`}
       >
         {paragraph}
       </p>
-      <Link
-        href={"/contact"}
-        className="bg-fr-accent-one px-8 py-4 rounded-sm block w-fit mx-auto font-bold hover:bg-fr-accent-one-mid transition-colors duration-150 mb-8 text-fr-white tracking-tight"
-      >
-        Request a Callout
-      </Link>
-      <a
-        href="tel:+447537149523"
-        className={`font-bold block w-fit tracking-tight text-2xl ${
-          classes
-            ? "text-fr-white hover:text-fr-accent-two"
-            : "text-fr-primary hover:text-fr-accent-one"
-        } transition-colors duration-150 mx-auto`}
-      >
-        Call today on 07537149523
-      </a>
+
+      <div className="flex flex-col sm:flex-row gap-4 sm:w-fit mx-auto">
+        <a
+          href="tel:+447537149523"
+          className={`bg-fr-accent-one text-fr-white font-bold flex items-center justify-center gap-2 w-full sm:w-48 rounded-sm px-6 py-4 transition-colors duration-300 hover:bg-fr-accent-one-dark focus-visible:outline-2 focus-visible:outline-offset-4 ${
+            classes
+              ? "focus-visible:outline-fr-white"
+              : "focus-visible:outline-fr-primary"
+          }`}
+        >
+          <FaPhoneAlt aria-hidden="true" className="shrink-0" size={12} />
+          07537 149523
+        </a>
+
+        <Link
+          href="/contact"
+          className={`flex items-center justify-center w-full sm:w-48 text-center rounded-sm px-6 py-4 font-bold ring-2 ring-inset transition-colors duration-300 focus-visible:outline-2 focus-visible:outline-offset-4 ${
+            classes
+              ? "text-fr-white ring-fr-white hover:ring-fr-accent-two hover:text-fr-accent-two focus-visible:outline-fr-white"
+              : "text-fr-primary ring-fr-primary hover:bg-fr-primary hover:text-fr-white focus-visible:outline-fr-primary"
+          }`}
+        >
+          Request a Callout
+        </Link>
+      </div>
     </section>
   );
 }

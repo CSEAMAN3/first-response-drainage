@@ -35,7 +35,7 @@ export default function ServicesArea() {
                   decoding="async"
                   className="w-[30%] h-auto mx-auto mb-4"
                 />
-                <h5 className="max-w-[14ch] text-center mx-auto group-hover:text-fr-accent-two transition-colors duration-300">
+                <h5 className="max-w-[17ch] text-center mx-auto group-hover:text-fr-accent-two transition-colors duration-300">
                   {s.service}
                 </h5>
               </Link>

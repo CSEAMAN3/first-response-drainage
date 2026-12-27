@@ -6,6 +6,7 @@ import {
 } from "@/lib/firstResponseImages";
 import ReviewCount from "./ReviewCount";
 import { GoogleReviewsPayload } from "@/lib/googleReviews";
+import { FaPhoneAlt } from "react-icons/fa";
 
 interface HeroProps {
   heading: string;
@@ -24,32 +25,34 @@ export default function Hero({
 }: HeroProps) {
   return (
     <section className="relative overflow-hidden">
-      <div className="relative z-10 grid w-full overflow-hidden bg-fr-primary px-8 py-16 md:h-[50vw] md:min-h-120 md:w-fit md:place-content-center md:rounded-r-full lg:h-125 lg:max-h-125 lg:min-h-125 lg:w-1/2">
+      <div className="relative z-10 grid items-center w-full overflow-hidden bg-fr-primary px-8 py-16 md:h-[50vw] md:min-h-120 md:w-2/3 md:max-w-130 md:rounded-r-full lg:h-125 lg:max-h-125 lg:min-h-125 lg:w-1/2 lg:max-w-200">
         <div>
-          <h1 className="mb-2 max-w-[36ch] text-balance text-xl font-bold text-fr-white md:max-w-[34ch] lg:max-w-[36ch]">
+          <h1 className="mb-2 max-w-[36ch] text-balance tracking-tight text-2xl leading-tight font-bold text-fr-white md:max-w-[28ch] lg:max-w-[36ch]">
             {heading}
           </h1>
 
           <ReviewCount reviewsData={reviewsData} classes={false} />
 
-          <p className="mb-8 max-w-[50ch] text-balance font-light text-fr-white md:max-w-[46ch] lg:max-w-[50ch]">
+          <p className="mb-8 max-w-[80ch] text-pretty font-light text-fr-white md:max-w-[46ch] lg:max-w-[50ch]">
             {paraOne}
           </p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 md:max-w-100">
+            <a
+              href="tel:+447537149523"
+              aria-label="Call First Response Drainage on 07537 149523"
+              className="flex gap-x-2 place-content-center w-full font-bold text-fr-white transition-colors duration-300 bg-fr-accent-one px-6 py-4 rounded-sm h-fit hover:bg-fr-accent-one-dark"
+            >
+              <FaPhoneAlt className="mt-1.5" size="12" />
+              07537 149523
+            </a>
 
-          <Link
-            href="/contact"
-            className="mb-6 block w-fit cursor-pointer rounded-sm bg-fr-accent-one px-8 py-4 font-bold text-fr-white transition-colors duration-300 hover:bg-fr-accent-one-mid"
-          >
-            Request a Callout
-          </Link>
-
-          <a
-            href="tel:+447537149523"
-            aria-label="Call First Response Drainage on 07537 149523"
-            className="block w-fit font-bold text-fr-white transition-colors duration-300 hover:text-fr-accent-two"
-          >
-            Call today on 07537 149523
-          </a>
+            <Link
+              href="/contact"
+              className="mb-6 block w-full text-center cursor-pointer rounded-sm px-6 py-4 font-bold text-fr-white ring-2 ring-inset ring-fr-white transition-all duration-300 hover:ring-fr-accent-two hover:text-fr-accent-two"
+            >
+              Request a Callout
+            </Link>
+          </div>
         </div>
       </div>
 

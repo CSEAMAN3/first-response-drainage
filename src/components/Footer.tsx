@@ -7,9 +7,9 @@ export default function Footer() {
   return (
     <footer className="bg-fr-primary">
       <div className="px-8 py-8 max-w-300 mx-auto">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-16">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-x-8 gap-y-16 items-start">
           {/* company info */}
-          <div className="grid grid-cols-1 gap-8">
+          <div className="grid grid-cols-1 gap-4">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/images/horizontal-logo-white.svg"
@@ -20,22 +20,31 @@ export default function Footer() {
               decoding="async"
               className="w-40 md:w-44 h-auto"
             />
+            <address className="not-italic text-fr-white/90 text-sm leading-relaxed">
+              <span className="font-bold text-fr-white block">
+                1st Response Drainage
+              </span>
+              18 Riverside Way, Brandon, Suffolk, IP27 0AN
+              <span className="block text-fr-accent-two-light mt-1">
+                Serving Norfolk, Suffolk &amp; Cambridgeshire
+              </span>
+            </address>
             <a
               href="tel:+447537149523"
-              className="text-fr-white font-bold hover:text-fr-accent-two w-fit transition-colors duration-150 tracking-tight"
+              className="text-fr-white font-bold text-sm hover:text-fr-accent-two w-fit transition-colors duration-150 tracking-tight"
             >
               <span className="tracking-normal">24/7</span> callout on
               07537149523
             </a>
             <a
               href="mailto:info@1stresponsedrainage.co.uk"
-              className="text-fr-white font-bold hover:text-fr-accent-two w-fit transition-colors duration-150 tracking-tight"
+              className="text-fr-white font-bold text-sm hover:text-fr-accent-two w-fit transition-colors duration-150 tracking-tight"
             >
               info@1stresponsedrainage.co.uk
             </a>
             <Link
               href="/contact"
-              className="font-bold bg-fr-accent-one w-fit px-8 py-4 text-fr-white rounded-sm hover:bg-fr-accent-one-mid transition-colors duration-150 tracking-tight"
+              className="font-bold bg-fr-accent-one w-fit px-8 py-4 text-fr-white rounded-sm hover:bg-fr-accent-one-dark transition-colors duration-300 tracking-tight"
             >
               Contact Us Online
             </Link>
@@ -58,7 +67,7 @@ export default function Footer() {
             </div>
           </div>
           {/* navigation */}
-          <div className="grid grid-cols-1 gap-4">
+          <div className="grid grid-cols-1 gap-2 lg:mt-19.5">
             <h2 className="text-fr-accent-two-light font-bold tracking-tight">
               Navigation
             </h2>
@@ -106,7 +115,7 @@ export default function Footer() {
             </Link>
           </div>
           {/* Services */}
-          <div className="grid grid-cols-1 gap-4">
+          <div className="grid grid-cols-1 gap-2 lg:mt-19.5">
             <h2 className="font-bold text-fr-accent-two-light tracking-tight">
               Drainage Services
             </h2>

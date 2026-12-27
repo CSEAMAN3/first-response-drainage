@@ -42,7 +42,7 @@ export default async function Home() {
       <ServicesSlider
         headingOpening="Keeping Your Drains"
         heading="Clear, Safe & Working"
-        paragraph="Our local drainage engineers deliver reliable drainage solutions, from clearing blockages to full inspections."
+        paragraph="Whether you're dealing with an unexpected drainage problem, planning preventative maintenance or investigating a recurring issue, we offer a comprehensive range of services for domestic and commercial properties."
       />
       <WhyUseUs />
       <div id="coverage">

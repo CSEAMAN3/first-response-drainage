@@ -1,10 +1,14 @@
-import { firstResponseImages as Images } from "@/lib/firstResponseImages";
-import { ResponseImageKey } from "@/lib/firstResponseImages";
+import {
+  firstResponseImages as Images,
+  ResponseImageKey,
+} from "@/lib/firstResponseImages";
 import CloudinaryOptImage from "./CloudinaryOptImage";
 
 interface CommonIssuesProps {
   heading: string;
   openingParagraph: string;
+  secondParagraph?: string;
+  closingParagraph?: string;
   bullets: string[];
   photo: ResponseImageKey;
 }
@@ -12,41 +16,60 @@ interface CommonIssuesProps {
 export default function CommonIssues({
   heading,
   openingParagraph,
+  secondParagraph,
+  closingParagraph,
   bullets,
   photo,
 }: CommonIssuesProps) {
   return (
-    <section className="relative py-8 md:py-16">
-      <div className="px-8 max-w-300 mx-auto mb-8">
-        <div className="flex flex-col gap-4 lg:gap-8 lg:flex-row md:items-start mb-8">
-          <h3 className="font-bold text-3xl md:text-4xl text-fr-white text-balance shrink-0">
-            Common Drainage <span className="block">{heading}</span>
-          </h3>
-          <p className="font-light text-fr-white flex-1 md:mt-1 max-w-[58ch]">
-            {openingParagraph}
+    <section
+      aria-labelledby="common-drainage-issues"
+      className="bg-fr-primary mb-40 relative"
+    >
+      <div className="max-w-140 lg:max-w-300 mx-auto px-8 pt-16 pb-40">
+        <div className="mx-auto w-fit lg:flex lg:items-start lg:gap-8">
+          <div>
+            <h2
+              id="common-drainage-issues"
+              className="font-bold text-3xl md:text-4xl text-fr-white tracking-tight leading-8 text-balance mb-4"
+            >
+              <span className="block text-xl text-fr-accent-two mb-1">
+                Common Drainage Issues
+              </span>{" "}
+              {heading}
+            </h2>
+            <div className="space-y-4 font-light text-fr-white max-w-[65ch] lg:max-w-[48ch] mb-4">
+              <p>{openingParagraph}</p>
+              {secondParagraph && <p>{secondParagraph}</p>}
+            </div>
+          </div>
+          <ul className="bg-white/5 border border-white/10 rounded-lg p-6 space-y-4 max-w-140 lg:max-w-none">
+            {bullets.map((bullet, id) => (
+              <li key={id} className="flex items-start gap-3 text-fr-white">
+                <span
+                  aria-hidden="true"
+                  className="size-1.5 rounded-full bg-fr-accent-two shrink-0 mt-[0.6em]"
+                />
+                <span>{bullet}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div className="mt-6">
+          <p className="text-fr-white font-bold max-w-[80ch] text-balance text-center mx-auto text-sm">
+            {closingParagraph ||
+              "Our engineers investigate the underlying cause of drainage problems, helping prevent recurring blockages and identify where specialist repairs may be needed."}
           </p>
         </div>
-        <ul className="text-fr-white list-disc grid grid-cols-1 md:grid-cols-2 gap-2 max-w-200 mb-8 px-4">
-          {bullets.map((bullet, id) => {
-            return <li key={id}>{bullet}</li>;
-          })}
-        </ul>
-        <p className="text-fr-accent-two-light font-bold max-w-[62ch] text-balance">
-          {/* {closingParagraph} */}
-          We&#39;ll clear the blockage quickly and advise whether a CCTV
-          inspection or targeted repairs are needed to stop the problem
-          returning.
-        </p>
+        <div className="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 w-[85%]">
+          <CloudinaryOptImage
+            {...Images[photo]}
+            quality={75}
+            sizes="(max-width: 767px) calc(100vw - 64px), 800px"
+            className="w-full max-w-200 h-60 object-cover mx-auto rounded-xl"
+          />
+        </div>
       </div>
-      <div className="max-w-300 mx-auto">
-        <CloudinaryOptImage
-          {...Images[photo]}
-          quality={75}
-          sizes="(max-width: 767px) 95vw, 800px"
-          className="w-[95%] max-w-200 h-60 md:h-80 object-cover mx-auto rounded-xl"
-        />
-      </div>
-      <div className="absolute top-0 left-0 w-screen h-[80%] bg-fr-primary -z-10" />
     </section>
   );
 }

@@ -6,27 +6,31 @@ export const locations: Location[] = [
     slug: "cambridge",
     location: "Cambridge",
     county: "Cambridgeshire",
-    modified: "2026-05-01",
+    modified: "2026-12-21",
     seo: {
-      metaTitle: "Drainage Services in Cambridge | 1st Response Drainage",
+      metaTitle: "Drain Unblocking Cambridge | 1st Response Drainage",
       metaDescription:
-        "Professional drainage services in Cambridge for homes, landlords and businesses. We handle blocked drains, CCTV surveys and specialist repairs with minimal disruption.",
+        "Blocked drains in Cambridge? We offer 24/7 drain unblocking, CCTV drain surveys and specialist drain repairs. Fast response with no callout fees.",
     },
     heroSection: {
-      heading: "Drainage Services in Cambridge",
+      heading: "Drain Unblocking & Drainage Services in Cambridge",
       paragraph:
-        "Providing fast, professional drainage services for homes, landlords and businesses in Cambridge and nearby areas. From blocked drains and CCTV surveys to specialist repairs, our experienced engineers are ready to help.",
+        "Fast, reliable drain unblocking in Cambridge and surrounding areas. Whether you have blocked drains or need a CCTV drain survey or specialist drain repairs, we're available 24/7 with no callout fees.",
       photo: "cambridge",
-      alt: "an aerial landscape overlooking Cambridge showing the area 1st response drainage covers for drainage services.",
+      alt: "Aerial view overlooking Cambridge",
     },
     servicesSection: {
       paragraph:
-        "Our drainage services in Cambridge support homes, landlords and businesses with a full range of drainage solutions. From blocked drains and CCTV surveys to specialist repairs, our engineers focus on resolving issues efficiently and with minimal disruption.",
+        "From historic buildings and Victorian terraces to modern housing developments and commercial premises, we provide drainage solutions tailored to the diverse range of properties across Cambridge.",
     },
     commonIssuesSection: {
-      heading: "Issues in Cambridge",
+      heading: "Throughout Cambridge",
       openingParagraph:
-        "Drainage issues in busy city areas can build up quickly, especially where pipework is older or shared between properties. Problems are often made worse by constant use and limited access for maintenance.",
+        "Cambridge's Victorian terraces in areas such as Mill Road and Romsey Town may have ageing pipework, shared drainage systems and restricted access for repairs.",
+      secondParagraph:
+        "In established residential neighbourhoods such as De Freville, roots from mature trees can enter underground drains through cracks or damaged joints. These factors, alongside everyday use, can contribute to a range of drainage problems, including:",
+      closingParagraph:
+        "Where drainage problems keep returning, a CCTV drain survey can help identify underlying defects, from damaged pipe joints to tree root intrusion, allowing our engineers to recommend targeted repairs rather than temporary solutions.",
       bullets: [
         "Blocked toilets, sinks, baths and showers",
         "Shared drainage runs causing recurring blockages",
@@ -39,9 +43,9 @@ export const locations: Location[] = [
     },
     surroundingAreas: {
       openingParagraph:
-        "Our drainage engineers regularly work beyond Cambridge itself, supporting surrounding towns, villages and residential areas nearby. This allows us to respond quickly across the wider local area when drainage issues arise.",
+        "Our drainage engineers regularly attend callouts across Cambridge and the surrounding towns and villages. Covering communities along the A11 and A14 corridors, we respond quickly to residential and commercial drainage problems throughout the Cambridge area, including:",
       closingParagraph:
-        "Our engineers regularly work in and around Cambridge, supporting a wide range of residential and commercial drainage systems with local knowledge and experience.",
+        "Our coverage extends from Cambridge city centre to the surrounding rural communities. If your town or village isn't listed above, our team will be happy to confirm coverage at your property.",
       nearByLocations: [
         "Histon",
         "Impington",
@@ -60,35 +64,49 @@ export const locations: Location[] = [
     LocationFaqs: [
       {
         id: 1,
-        question:
-          "Do you provide drainage services throughout Cambridge and nearby areas?",
+        question: "How quickly can you attend a blocked drain in Cambridge?",
         answer:
-          "Yes. We cover Cambridge city centre as well as surrounding neighbourhoods and nearby villages. Our engineers regularly work in residential streets, new developments and commercial areas across the city.",
+          "Our drainage engineers are available 24/7 across Cambridge and the surrounding areas. Response times depend on engineer availability, but we prioritise urgent drainage problems. Contact our team directly for an estimated attendance time.",
       },
       {
         id: 2,
-        question: "Are drainage issues common in older Cambridge properties?",
+        question: "How much does drain unblocking cost in Cambridge?",
         answer:
-          "Many properties in Cambridge have older drainage systems, which can be more prone to blockages, joint defects and root intrusion. We often recommend inspections or thorough cleaning to address underlying issues rather than temporary fixes.",
+          "Our drain unblocking services start from £95 + VAT, with no callout fees. The total cost depends on the nature of the blockage, access to the drainage system and the work required to resolve the problem. Contact our team for further pricing information.",
       },
       {
         id: 3,
-        question:
-          "Can you carry out CCTV drainage surveys for Cambridge homebuyers?",
+        question: "What types of blocked drains can you clear?",
         answer:
-          "Yes. CCTV drainage surveys are commonly requested by buyers and surveyors in Cambridge, particularly for older or extended properties. Our surveys provide clear footage and reports to help identify hidden drainage problems before purchase.",
+          "We clear blockages affecting toilets, sinks, baths, showers, external drains and underground drainage systems. Our engineers use specialist equipment, including high-pressure water jetting, to remove stubborn blockages and restore drainage flow.",
       },
       {
         id: 4,
-        question: "Do you work with Cambridge landlords and rental properties?",
+        question:
+          "Why does my drain keep blocking in an older Cambridge property?",
         answer:
-          "We regularly support landlords, letting agents and property managers across Cambridge. This includes clearing blockages, carrying out inspections and providing documentation where required for maintenance or compliance purposes.",
+          "Recurring blockages in older properties can be caused by deteriorating pipework, damaged joints, shared drainage systems or tree root intrusion. A CCTV drain survey can help identify the underlying cause and establish whether specialist cleaning or drainage repairs are required.",
       },
       {
         id: 5,
-        question: "How quickly can you attend a drainage issue in Cambridge?",
+        question:
+          "Can you carry out CCTV drain surveys for Cambridge homebuyers?",
         answer:
-          "Response times depend on availability, but we aim to attend Cambridge callouts as quickly as possible. If you're experiencing an urgent drainage problem, contacting us directly allows us to prioritise your request.",
+          "Yes. Our pre-purchase CCTV drainage surveys help homebuyers identify hidden defects, damaged pipework and potential drainage problems before completing a property purchase. We provide survey footage and reports to help you make a more informed decision.",
+      },
+      {
+        id: 6,
+        question:
+          "Can you repair damaged drains without digging up my property?",
+        answer:
+          "Where suitable, we use specialist no-dig drainage repair techniques, including patch lining, to repair cracked or damaged pipes internally. A drainage inspection helps determine whether this approach is suitable for your property.",
+      },
+      {
+        id: 7,
+        question:
+          "Do you provide drainage services for Cambridge businesses and landlords?",
+        answer:
+          "Yes. We support businesses, landlords, letting agents and property managers across Cambridge with drain unblocking, CCTV inspections, drainage repairs and preventative maintenance.",
       },
     ],
   },
@@ -114,7 +132,7 @@ export const locations: Location[] = [
         "Our drainage services in Chatteris cover everything from blocked drains to detailed CCTV inspections and targeted repairs. Each service is carried out with care, efficiency and a focus on preventing repeat issues.",
     },
     commonIssuesSection: {
-      heading: "Issues in Chatteris",
+      heading: "Throughout Chatteris",
       openingParagraph:
         "Drainage systems in smaller towns often serve both older and newer properties, which can lead to compatibility issues. Minor problems can worsen if underlying faults are left unresolved.",
       bullets: [
@@ -205,7 +223,7 @@ export const locations: Location[] = [
         "We provide a full range of drainage services in Ely, supporting both residential and commercial properties. From urgent blockages to planned inspections, our engineers deliver practical, long-lasting solutions.",
     },
     commonIssuesSection: {
-      heading: "Issues in Ely",
+      heading: "Throughout Ely",
       openingParagraph:
         "Properties in and around Ely often experience drainage problems linked to ageing pipework and ground conditions. Without proper inspection, recurring issues can be difficult to pinpoint.",
       bullets: [
@@ -294,7 +312,7 @@ export const locations: Location[] = [
         "Our drainage services in Great Shelford are designed to tackle everyday issues as well as more complex problems. We focus on effective clearance, accurate diagnosis and reliable repair work.",
     },
     commonIssuesSection: {
-      heading: "Issues in Great Shelford",
+      heading: "Throughout Great Shelford",
       openingParagraph:
         "Drainage issues in residential villages like Great Shelford often develop gradually, especially where systems have been extended over time. Early signs are often missed until blockages become persistent.",
       bullets: [
@@ -386,7 +404,7 @@ export const locations: Location[] = [
         "We support customers in Littleport with a complete selection of drainage services, from emergency callouts to preventative surveys. Our approach prioritises safety, efficiency and long-term performance.",
     },
     commonIssuesSection: {
-      heading: "Issues in Littleport",
+      heading: "Throughout Littleport",
       openingParagraph:
         "Drainage systems in Littleport can be affected by ground movement and long pipe runs serving multiple areas of a property. Small blockages can quickly escalate without proper clearance.",
       bullets: [
@@ -476,7 +494,7 @@ export const locations: Location[] = [
         "Our drainage services in Saffron Walden are tailored to suit homes and businesses alike. Whether clearing blockages or carrying out inspections, we aim to resolve problems properly, first time, everytime.",
     },
     commonIssuesSection: {
-      heading: "Issues in Saffron Walden",
+      heading: "Throughout Saffron Walden",
       openingParagraph:
         "Older drainage systems are common in and around Saffron Walden, increasing the likelihood of hidden defects. Regular use and limited maintenance can cause gradual system failure.",
       bullets: [
@@ -568,7 +586,7 @@ export const locations: Location[] = [
         "We deliver comprehensive drainage services in Soham, handling everything from routine blockages to specialist repair work. Each service is completed with minimal disruption and clear communication.",
     },
     commonIssuesSection: {
-      heading: "Issues in Soham",
+      heading: "Throughout Soham",
       openingParagraph:
         "Drainage problems in Soham are often linked to older pipe materials and changing usage demands. Without inspection, issues may return shortly after being cleared.",
       bullets: [
@@ -658,7 +676,7 @@ export const locations: Location[] = [
         "Our drainage services in St Ives address both immediate issues and underlying causes. From clearance to inspections and repairs, we help keep drainage systems working as they should.",
     },
     commonIssuesSection: {
-      heading: "Issues in St Ives",
+      heading: "Throughout St Ives",
       openingParagraph:
         "In busy residential areas like St Ives, drainage systems can become overloaded, particularly where properties share pipework. Minor issues can quickly spread through connected systems.",
       bullets: [
@@ -748,7 +766,7 @@ export const locations: Location[] = [
         "We offer a wide range of drainage services in Wisbech, supporting domestic and commercial customers. Our work focuses on restoring flow, identifying faults and preventing recurring problems.",
     },
     commonIssuesSection: {
-      heading: "Issues in Wisbech",
+      heading: "Throughout Wisbech",
       openingParagraph:
         "Drainage systems in Wisbech often contend with long runs and external ground conditions, making them vulnerable to repeated issues. Problems can worsen quickly if not dealt with correctly.",
       bullets: [
@@ -840,7 +858,7 @@ export const locations: Location[] = [
         "Our drainage services in Attleborough cover all aspects of drainage maintenance and repair. We help customers manage blockages, inspections and repairs with dependable, professional service.",
     },
     commonIssuesSection: {
-      heading: "Issues in Attleborough",
+      heading: "Throughout Attleborough",
       openingParagraph:
         "Drainage issues in Attleborough often develop unnoticed, particularly where systems serve extensions or outbuildings. Early warning signs are commonly overlooked.",
       bullets: [
@@ -931,7 +949,7 @@ export const locations: Location[] = [
         "We provide reliable drainage services in Cromer, supporting properties with clearance, inspection and repair work. Each service is delivered with a focus on long-term effectiveness.",
     },
     commonIssuesSection: {
-      heading: "Issues in Cromer",
+      heading: "Throughout Cromer",
       openingParagraph:
         "Coastal environments like Cromer can place additional strain on drainage systems. Salt air, sand and debris all contribute to faster build-up within pipework.",
       bullets: [
@@ -1023,7 +1041,7 @@ export const locations: Location[] = [
         "Our drainage services in Dereham are designed to deal with both urgent issues and ongoing concerns. From blocked drains to surveys and repairs, we deliver practical solutions you can rely on.",
     },
     commonIssuesSection: {
-      heading: "Issues in Dereham",
+      heading: "Throughout Dereham",
       openingParagraph:
         "Drainage systems in Dereham often serve a mix of old and modern properties, which can lead to compatibility issues. Blockages may return if the root cause isn't addressed.",
       bullets: [
@@ -1113,7 +1131,7 @@ export const locations: Location[] = [
         "We support customers in Diss with a full suite of drainage services, addressing blockages, system faults and structural issues. Our engineers focus on resolving problems thoroughly and efficiently.",
     },
     commonIssuesSection: {
-      heading: "Issues in Diss",
+      heading: "Throughout Diss",
       openingParagraph:
         "Drainage systems in Diss often serve older properties where pipework may have been modified over time. Small issues can quickly become recurring problems if the underlying cause isn't identified.",
       bullets: [
@@ -1204,7 +1222,7 @@ export const locations: Location[] = [
         "Our drainage services in Downham Market include everything from emergency unblocking to planned inspection and repair work. We help maintain healthy drainage systems for all property types.",
     },
     commonIssuesSection: {
-      heading: "Issues in Downham Market",
+      heading: "Throughout Downham Market",
       openingParagraph:
         "In areas like Downham Market, drainage problems often arise from ageing systems combined with modern usage demands. Early intervention can help prevent more serious disruption.",
       bullets: [
@@ -1297,7 +1315,7 @@ export const locations: Location[] = [
         "We deliver comprehensive drainage services in Fakenham, helping customers manage blockages, inspections and drainage repairs. Our approach is straightforward, effective and focused on lasting results.",
     },
     commonIssuesSection: {
-      heading: "Issues in Fakenham",
+      heading: "Throughout Fakenham",
       openingParagraph:
         "Drainage issues in Fakenham commonly develop gradually, particularly where systems haven't been inspected for some time. Problems often return without thorough cleaning or assessment.",
       bullets: [
@@ -1388,7 +1406,7 @@ export const locations: Location[] = [
         "Our drainage services in Great Yarmouth support both domestic and commercial properties with clearance, inspection and repair solutions. We focus on fast response and dependable outcomes.",
     },
     commonIssuesSection: {
-      heading: "Issues in Great Yarmouth",
+      heading: "Throughout Great Yarmouth",
       openingParagraph:
         "High usage and external conditions can place added strain on drainage systems in Great Yarmouth. Without proper maintenance, minor issues can quickly escalate.",
       bullets: [
@@ -1481,7 +1499,7 @@ export const locations: Location[] = [
         "We offer a complete range of drainage services in Hethersett, covering routine issues and more complex drainage problems. Each service is carried out with care and attention to detail.",
     },
     commonIssuesSection: {
-      heading: "Issues in Hethersett",
+      heading: "Throughout Hethersett",
       openingParagraph:
         "Drainage systems in residential areas like Hethersett can suffer from gradual build-up and limited access for cleaning. Problems are often only noticed once drainage performance drops.",
       bullets: [
@@ -1574,7 +1592,7 @@ export const locations: Location[] = [
         "Our drainage services in Holt provide practical support for blocked drains, inspections and repairs. We focus on efficient solutions that protect the long-term condition of drainage systems.",
     },
     commonIssuesSection: {
-      heading: "Issues in Holt",
+      heading: "Throughout Holt",
       openingParagraph:
         "In Holt, drainage issues often stem from older pipework combined with modern fittings. Without inspection, faults may continue to reappear after basic clearance.",
       bullets: [
@@ -1665,7 +1683,7 @@ export const locations: Location[] = [
         "We provide full drainage services in King's Lynn, supporting properties with clearance, surveys and specialist repairs. Our engineers aim to minimise disruption while delivering reliable results.",
     },
     commonIssuesSection: {
-      heading: "Issues in King's Lynn",
+      heading: "Throughout King's Lynn",
       openingParagraph:
         "Drainage systems in King's Lynn often serve busy residential and commercial areas, increasing wear on shared pipework. Minor issues can quickly affect multiple fixtures.",
       bullets: [
@@ -1757,7 +1775,7 @@ export const locations: Location[] = [
         "Our drainage services in Necton are designed to keep systems flowing and issues under control. From unblocking to inspections, we provide dependable support for local properties.",
     },
     commonIssuesSection: {
-      heading: "Issues in Necton",
+      heading: "Throughout Necton",
       openingParagraph:
         "Drainage problems in Necton frequently relate to long pipe runs and limited routine maintenance. Early warning signs are often subtle but important to address.",
       bullets: [
@@ -1847,7 +1865,7 @@ export const locations: Location[] = [
         "We support customers in North Walsham with a wide range of drainage services, including blockages, surveys and repairs. Our focus is on accurate diagnosis and effective resolution.",
     },
     commonIssuesSection: {
-      heading: "Issues in North Walsham",
+      heading: "Throughout North Walsham",
       openingParagraph:
         "Drainage systems in North Walsham can experience recurring problems where pipework has aged or been altered. Identifying the cause is key to preventing repeat blockages.",
       bullets: [
@@ -1936,7 +1954,7 @@ export const locations: Location[] = [
         "Our drainage services in Norwich cover everything from emergency blockages to detailed CCTV inspections and repairs. We help homeowners and businesses maintain reliable drainage systems through practical, well-planned solutions.",
     },
     commonIssuesSection: {
-      heading: "Issues in Norwich",
+      heading: "Throughout Norwich",
       openingParagraph:
         "Drainage issues in busy city areas can build up quickly, especially when pipework is older or shared between properties. If you're experiencing slow drainage, smells, or repeated blockages, it's often best to diagnose and clean the system properly rather than relying on temporary fixes.",
       bullets: [
@@ -2026,7 +2044,7 @@ export const locations: Location[] = [
         "Our drainage services in Swaffham cover all key aspects of drainage care, from emergency clearance to planned inspections. We aim to resolve issues efficiently and prevent repeat problems.",
     },
     commonIssuesSection: {
-      heading: "Issues in Swaffham",
+      heading: "Throughout Swaffham",
       openingParagraph:
         "Drainage issues in Swaffham often develop slowly, particularly where systems have not been inspected regularly. Left unchecked, small faults can worsen.",
       bullets: [
@@ -2116,7 +2134,7 @@ export const locations: Location[] = [
         "We deliver professional drainage services in Thetford, helping manage blockages, inspections and repair work. Each service is completed with reliability and long-term performance in mind.",
     },
     commonIssuesSection: {
-      heading: "Issues in Thetford",
+      heading: "Throughout Thetford",
       openingParagraph:
         "Drainage systems in Thetford may be affected by both ground conditions and ageing infrastructure. Repeated problems often indicate deeper system issues.",
       bullets: [
@@ -2208,7 +2226,7 @@ export const locations: Location[] = [
         "Our drainage services in Watton support homes and businesses with effective clearance, inspections and repairs. We focus on practical solutions that keep drainage systems working properly.",
     },
     commonIssuesSection: {
-      heading: "Issues in Watton",
+      heading: "Throughout Watton",
       openingParagraph:
         "In Watton, drainage issues often arise from gradual build-up and hidden pipe defects. Early diagnosis can help prevent unexpected failures.",
       bullets: [
@@ -2299,7 +2317,7 @@ export const locations: Location[] = [
         "We provide a complete selection of drainage services in Wymondham, addressing both immediate issues and underlying faults. Our engineers work efficiently to deliver lasting results.",
     },
     commonIssuesSection: {
-      heading: "Issues in Wymondham",
+      heading: "Throughout Wymondham",
       openingParagraph:
         "Drainage systems in Wymondham frequently serve extended or altered properties, increasing the risk of recurring problems. Proper inspection helps identify faults early.",
       bullets: [
@@ -2392,7 +2410,7 @@ export const locations: Location[] = [
         "Our drainage services in Aldeburgh help manage common drainage issues and more complex problems. From blocked drains to inspections and repairs, we offer reliable, professional support.",
     },
     commonIssuesSection: {
-      heading: "Issues in Aldeburgh",
+      heading: "Throughout Aldeburgh",
       openingParagraph:
         "Coastal conditions in Aldeburgh can accelerate drainage build-up and wear. Without regular maintenance, systems can become less effective over time.",
       bullets: [
@@ -2483,7 +2501,7 @@ export const locations: Location[] = [
         "We provide comprehensive drainage services in Beccles, supporting properties with clearance, surveys and repair work. Our focus is on effective solutions and long-term reliability.",
     },
     commonIssuesSection: {
-      heading: "Issues in Beccles",
+      heading: "Throughout Beccles",
       openingParagraph:
         "Drainage issues in Beccles often stem from older systems and gradual debris build-up. Small blockages can quickly return without proper clearance.",
       bullets: [
@@ -2575,7 +2593,7 @@ export const locations: Location[] = [
         "Our drainage services in Beck Row cover everything from blocked drains to targeted inspections and repairs. We aim to resolve issues efficiently while preventing future disruption.",
     },
     commonIssuesSection: {
-      heading: "Issues in Beck Row",
+      heading: "Throughout Beck Row",
       openingParagraph:
         "Drainage systems in Beck Row may experience recurring issues where pipework hasn't been inspected regularly. Minor faults can worsen over time.",
       bullets: [
@@ -2668,7 +2686,7 @@ export const locations: Location[] = [
         "We support customers in Brandon with a full range of drainage services, handling routine issues and specialist repairs. Our approach is practical, thorough and dependable.",
     },
     commonIssuesSection: {
-      heading: "Issues in Brandon",
+      heading: "Throughout Brandon",
       openingParagraph:
         "Drainage problems in Brandon often develop unnoticed until systems begin to fail. Early inspection can help avoid repeated disruption.",
       bullets: [
@@ -2758,7 +2776,7 @@ export const locations: Location[] = [
         "Our drainage services in Bungay are designed to address both urgent blockages and ongoing drainage concerns. We focus on accurate diagnosis and effective long-term solutions.",
     },
     commonIssuesSection: {
-      heading: "Issues in Bungay",
+      heading: "Throughout Bungay",
       openingParagraph:
         "In Bungay, drainage systems can struggle with modern usage demands on older infrastructure. Identifying faults early helps prevent ongoing issues.",
       bullets: [
@@ -2849,7 +2867,7 @@ export const locations: Location[] = [
         "Our drain unblocking services in Bury St Edmunds support homes and businesses with blocked drains, CCTV inspections, and specialist repairs. We focus on fixing issues properly to prevent repeat problems.",
     },
     commonIssuesSection: {
-      heading: "Issues in Bury St Edmunds",
+      heading: "Throughout Bury St Edmunds",
       openingParagraph:
         "Many drain unblocking issues in Bury St Edmunds are caused by deeper problems such as build-up, root ingress, or pipe defects. If you're dealing with recurring blockages, a CCTV inspection can identify the cause and help prevent the issue returning.",
       bullets: [
@@ -2941,7 +2959,7 @@ export const locations: Location[] = [
         "We deliver reliable drainage services in Haverhill, supporting homes and businesses with clearance, inspections and repairs. Our engineers focus on resolving issues properly and efficiently.",
     },
     commonIssuesSection: {
-      heading: "Issues in Haverhill",
+      heading: "Throughout Haverhill",
       openingParagraph:
         "Drainage systems in Haverhill often experience repeated issues where maintenance has been limited. Thorough cleaning and inspection help restore performance.",
       bullets: [
@@ -3032,7 +3050,7 @@ export const locations: Location[] = [
         "We deliver comprehensive drainage services in Ipswich, assisting homes and businesses with blocked drains, inspections and long-term repair solutions. Our engineers work efficiently to keep drainage systems performing as they should.",
     },
     commonIssuesSection: {
-      heading: "Issues in Ipswich",
+      heading: "Throughout Ipswich",
       openingParagraph:
         "Drainage systems in Ipswich often serve a mix of older buildings and modern developments, which can place extra strain on shared and ageing pipework. Without proper inspection and cleaning, minor issues can quickly develop into recurring drainage problems.",
       bullets: [
@@ -3123,7 +3141,7 @@ export const locations: Location[] = [
         "Our drainage services in Mildenhall cover all aspects of drainage care, from emergency blockages to planned inspections. We provide practical support tailored to each property.",
     },
     commonIssuesSection: {
-      heading: "Issues in Mildenhall",
+      heading: "Throughout Mildenhall",
       openingParagraph:
         "Drainage issues in Mildenhall are commonly linked to debris build-up and ageing pipe materials. Without inspection, problems can persist.",
       bullets: [
@@ -3216,7 +3234,7 @@ export const locations: Location[] = [
         "We offer a complete range of drainage services in Newmarket, addressing blockages, surveys and repair work. Each service is carried out with care and attention to long-term performance.",
     },
     commonIssuesSection: {
-      heading: "Issues in Newmarket",
+      heading: "Throughout Newmarket",
       openingParagraph:
         "Drainage systems in Newmarket often serve both residential and commercial properties, increasing demand. Problems can escalate quickly without proper maintenance.",
       bullets: [
@@ -3309,7 +3327,7 @@ export const locations: Location[] = [
         "Our drainage services in Red Lodge support local properties with effective clearance, inspections and repairs. We focus on reliable outcomes and minimal disruption.",
     },
     commonIssuesSection: {
-      heading: "Issues in Red Lodge",
+      heading: "Throughout Red Lodge",
       openingParagraph:
         "Drainage issues in Red Lodge may develop gradually as systems age. Regular inspection helps prevent unexpected failures.",
       bullets: [
@@ -3402,7 +3420,7 @@ export const locations: Location[] = [
         "We provide professional drainage services in Stowmarket, helping manage everyday issues and more complex drainage problems. Our solutions are practical, efficient and dependable.",
     },
     commonIssuesSection: {
-      heading: "Issues in Stowmarket",
+      heading: "Throughout Stowmarket",
       openingParagraph:
         "Drainage systems in Stowmarket often experience recurring faults where older pipework is in place. Identifying the cause is key to lasting repairs.",
       bullets: [
@@ -3494,7 +3512,7 @@ export const locations: Location[] = [
         "Our drainage services in Sudbury cover blocked drains, inspections and repair work for a range of properties. We aim to keep drainage systems running smoothly and reliably.",
     },
     commonIssuesSection: {
-      heading: "Issues in Sudbury",
+      heading: "Throughout Sudbury",
       openingParagraph:
         "Drainage problems in Sudbury often worsen over time if early signs are ignored. Proper diagnosis helps prevent repeated disruption.",
       bullets: [
@@ -3585,7 +3603,7 @@ export const locations: Location[] = [
         "We support customers in Sutton with a wide range of drainage services, from clearance to inspections and repairs. Our focus is on effective solutions that last.",
     },
     commonIssuesSection: {
-      heading: "Issues in Sutton",
+      heading: "Throughout Sutton",
       openingParagraph:
         "Drainage systems in Sutton can struggle with gradual build-up and hidden faults. Routine inspection helps maintain performance.",
       bullets: [
@@ -3676,7 +3694,7 @@ export const locations: Location[] = [
         "Our drainage services in Woolpit are designed to prevent recurring issues and maintain system performance. We provide dependable clearance, inspection and repair services.",
     },
     commonIssuesSection: {
-      heading: "Issues in Woolpit",
+      heading: "Throughout Woolpit",
       openingParagraph:
         "Drainage issues in Woolpit often relate to debris accumulation and ageing infrastructure. Without maintenance, problems can reoccur.",
       bullets: [

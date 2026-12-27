@@ -21,9 +21,12 @@ export default function Reviews({ reviewsData }: ReviewsProps) {
   const emptyStars = 5 - fullStars - (hasHalfStar ? 1 : 0);
 
   return (
-    <section className="pt-8 pb-16 px-8 max-w-280 mx-auto">
-      <h2 className="text-center font-light mb-8 text-balance tracking-tight">
-        Our Customers say <span className="font-bold text-lg">Excellent</span>{" "}
+    <section
+      className="pt-8 pb-16 px-8 max-w-280 mx-auto"
+      aria-labelledby="reviews-heading"
+    >
+      <p className="text-center font-light mb-8 text-balance tracking-tight">
+        Rated <span className="font-bold text-lg">Excellent</span>{" "}
         <span className="inline-block">
           <span className="text-fr-accent-two text-xl flex">
             {Array.from({ length: fullStars }).map((_, i) => (
@@ -48,16 +51,19 @@ export default function Reviews({ reviewsData }: ReviewsProps) {
         <span className="font-bold">{rating.toFixed(1)}</span> out of 5 based on{" "}
         <span className="font-bold">{total} reviews</span>{" "}
         <FcGoogle className="inline-block mb-1" size={32} />
-      </h2>
+      </p>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-4">
         <div className="place-content-center">
-          <h3 className="font-bold text-fr-primary text-xl text-balance max-w-[40ch] mb-2 tracking-tight">
+          <h2
+            id="reviews-heading"
+            className="font-bold text-fr-primary text-xl text-balance max-w-[40ch] mb-2 tracking-tight"
+          >
             Trusted by Homeowners & Businesses Across East Anglia
-          </h3>
+          </h2>
           <p className="font-light text-balance max-w-[60ch] mb-4">
-            We&#39;re proud to support customers across the east of England with
-            fast, reliable drainage services. Here&#39;s what our customers say
-            about their experience with our team.
+            Our reputation is built on quality workmanship and a positive
+            customer experience. Read what our customers across East Anglia have
+            to say about 1st Response Drainage.
           </p>
           <Link
             target="_blank"

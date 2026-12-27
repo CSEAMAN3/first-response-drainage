@@ -110,6 +110,8 @@ export type Location = {
   commonIssuesSection: {
     heading: string;
     openingParagraph: string;
+    secondParagraph?: string;
+    closingParagraph?: string;
     bullets: string[];
     //   photo: string;
   };
