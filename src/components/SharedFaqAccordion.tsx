@@ -3,13 +3,17 @@
 import { useId, useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { FaChevronDown } from "react-icons/fa";
-import type { LocationFaq } from "../../types";
+import type { FaqItem } from "../../types";
 
-interface FaqAccordionLocProps {
-  faqs: LocationFaq[];
+interface SharedFaqAccordionProps {
+  faqs: FaqItem[];
+  className?: string;
 }
 
-export default function FaqAccordionLoc({ faqs }: FaqAccordionLocProps) {
+export default function SharedFaqAccordion({
+  faqs,
+  className = "",
+}: SharedFaqAccordionProps) {
   const accordionId = useId();
   const shouldReduceMotion = useReducedMotion();
 
@@ -20,7 +24,7 @@ export default function FaqAccordionLoc({ faqs }: FaqAccordionLocProps) {
   };
 
   return (
-    <div className="max-w-225 mx-auto mb-12">
+    <div className={`max-w-225 mx-auto mb-12 ${className}`}>
       {faqs.map((question) => {
         const isOpen = openQuestion === question.id;
         const questionId = `${accordionId}-${question.id}-question`;

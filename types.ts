@@ -5,10 +5,13 @@ export type Nav = {
   title: string;
 };
 
-export type Faq = {
+export type FaqItem = {
   id: number;
   question: string;
   answer: string;
+};
+
+export type Faq = FaqItem & {
   category: string;
 };
 
@@ -81,11 +84,7 @@ export type Service = {
   };
 };
 
-export type LocationFaq = {
-  id: number;
-  question: string;
-  answer: string;
-};
+export type LocationFaq = FaqItem;
 
 export type Location = {
   slug: string;

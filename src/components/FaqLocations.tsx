@@ -1,5 +1,5 @@
 import Link from "next/link";
-import FaqAccordionLoc from "./FaqAccordionLoc";
+import SharedFaqAccordion from "./SharedFaqAccordion";
 import type { LocationFaq } from "../../types";
 
 interface FaqLocationsProps {
@@ -27,7 +27,7 @@ export default function FaqLocations({
           {paragraph}
         </p>
 
-        <FaqAccordionLoc faqs={faqs} />
+        <SharedFaqAccordion faqs={faqs} />
 
         <Link
           href="/faq"

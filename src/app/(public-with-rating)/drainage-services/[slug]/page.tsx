@@ -64,9 +64,9 @@ export default async function ServicePage({ params }: PageProps) {
 
   if (!service) notFound();
 
-  const serviceFaqs = faQuestions
-    .filter((q) => q.category === service.faqSection.category)
-    .map(({ question, answer }) => ({ question, answer }));
+  const serviceFaqs = faQuestions.filter(
+    (q) => q.category === service.faqSection.category,
+  );
 
   const items = [
     { label: "No callout fees", iconKey: "badge" },
@@ -138,9 +138,11 @@ export default async function ServicePage({ params }: PageProps) {
       />
       {/* Faq Section */}
       <Faq
+        key={service.slug}
         questionCat={service.faqSection.category}
         heading={service.faqSection.heading}
         paragraph={service.faqSection.paragraph}
+        faqs={serviceFaqs}
         showViewMoreLink={true}
         classes={true}
       />
