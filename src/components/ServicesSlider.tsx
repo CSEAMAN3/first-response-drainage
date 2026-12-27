@@ -12,9 +12,15 @@ export default function ServicesSlider({
   paragraph,
 }: ServicesSliderProps) {
   return (
-    <section className="bg-fr-light-grey">
+    <section
+      className="bg-fr-light-grey"
+      aria-labelledby="drainage-services-heading"
+    >
       <div className="px-8 py-8 md:py-16 max-w-300 mx-auto">
-        <h2 className="font-bold text-2xl md:text-3xl md:max-w-[30ch] text-fr-primary text-balance mb-2 tracking-tight">
+        <h2
+          id="drainage-services-heading"
+          className="font-bold text-2xl md:text-3xl md:max-w-[30ch] text-fr-primary text-balance mb-2 tracking-tight"
+        >
           {headingOpening && (
             <span className="block text-xl">{headingOpening}</span>
           )}

@@ -1,10 +1,9 @@
 "use client";
 
-import { motion } from "framer-motion";
 import Link from "next/link";
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
-import { useReducedMotion } from "framer-motion";
+import { useReducedMotion, motion } from "framer-motion";
 import { headerNav } from "../lib/navigations";
 
 export default function HeaderNav() {
@@ -16,30 +15,155 @@ export default function HeaderNav() {
 
   const filteredNav = headerNav.filter((link) => link.title !== "Home");
 
+  const menuButtonRef = useRef<HTMLButtonElement>(null);
+
   useEffect(() => {
+    const desktopBreakpoint = window.matchMedia("(min-width: 48rem)");
+
     const updateNavWidth = () => {
-      if (innerWidth < 550) {
+      if (desktopBreakpoint.matches) {
+        setToggleNav(false);
+      }
+
+      if (window.innerWidth < 550) {
         setNavWidth("80vw");
-      } else if (innerWidth < 650) {
+      } else if (window.innerWidth < 650) {
         setNavWidth("60vw");
-      } else if (innerWidth < 750) {
-        setNavWidth("50vw");
       } else {
         setNavWidth("50vw");
       }
     };
+
     updateNavWidth();
 
     window.addEventListener("resize", updateNavWidth);
-    return () => window.removeEventListener("resize", updateNavWidth);
+    desktopBreakpoint.addEventListener("change", updateNavWidth);
+
+    return () => {
+      window.removeEventListener("resize", updateNavWidth);
+      desktopBreakpoint.removeEventListener("change", updateNavWidth);
+    };
   }, []);
+
+  useEffect(() => {
+    if (!toggleNav) return;
+
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        event.preventDefault();
+        menuButtonRef.current?.focus();
+        setToggleNav(false);
+      }
+    };
+
+    window.addEventListener("keydown", handleKeyDown);
+
+    return () => {
+      window.removeEventListener("keydown", handleKeyDown);
+    };
+  }, [toggleNav]);
 
   return (
     <div>
-      {/* mobile nav */}
-      <motion.div animate={toggleNav ? "open" : "close"} initial="close">
+      {/* nav bars */}
+      <motion.button
+        ref={menuButtonRef}
+        className={`w-8 h-8 ${
+          toggleNav ? "fixed" : "absolute"
+        } top-7.5 right-6 cursor-pointer md:hidden group z-60 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 ${
+          toggleNav
+            ? "focus-visible:outline-white"
+            : "focus-visible:outline-fr-primary"
+        }`}
+        onClick={() => setToggleNav((previous) => !previous)}
+        initial={false}
+        type="button"
+        aria-label={
+          toggleNav ? "Close navigation menu" : "Open navigation menu"
+        }
+        aria-expanded={toggleNav}
+        aria-controls="mobile-navigation"
+        animate={toggleNav ? "open" : "close"}
+      >
+        {/* top bar */}
         <motion.div
-          className="bg-fr-primary h-screen fixed top-0 right-0 overflow-hidden z-50"
+          className={`w-full h-1.5 rounded-xs ${
+            toggleNav ? "bg-fr-white" : "bg-fr-primary"
+          } group-hover:bg-fr-accent-two group-hover:shadow-xl transition-colors duration-150 absolute motion-reduce:transition-none`}
+          style={{
+            top: "0%",
+            y: "0%",
+            rotate: "0deg",
+          }}
+          variants={{
+            open: {
+              top: ["0%", "50%", "50%"],
+              y: ["0%", "-50%", "-50%"],
+              rotate: ["0deg", "0deg", "45deg"],
+            },
+            close: {
+              top: ["50%", "50%", "0%"],
+              y: ["-50%", "-50%", "0%"],
+              rotate: ["45deg", "0deg", "0deg"],
+            },
+          }}
+          transition={shouldReduceMotion ? { duration: 0 } : undefined}
+        />
+        {/* middle bar */}
+        <motion.div
+          className={`w-full h-1.5 rounded-xs ${
+            toggleNav ? "bg-fr-white" : "bg-fr-primary"
+          } group-hover:bg-fr-accent-two group-hover:shadow-xl transition-colors duration-150 absolute motion-reduce:transition-none`}
+          style={{
+            top: "50%",
+            y: "-50%",
+            rotate: "0deg",
+          }}
+          variants={{
+            open: {
+              rotate: ["0deg", "0deg", "45deg"],
+            },
+            close: {
+              rotate: ["45deg", "0deg", "0deg"],
+            },
+          }}
+          transition={shouldReduceMotion ? { duration: 0 } : undefined}
+        />
+        {/* bottom bar */}
+        <motion.div
+          className={`w-full h-1.5 rounded-xs ${
+            toggleNav ? "bg-fr-white" : "bg-fr-primary"
+          } group-hover:bg-fr-accent-two group-hover:shadow-xl transition-colors duration-150 absolute motion-reduce:transition-none`}
+          style={{
+            top: "100%",
+            y: "-100%",
+            rotate: "0deg",
+          }}
+          variants={{
+            open: {
+              top: ["100%", "50%", "50%"],
+              y: ["-100%", "-50%", "-50%"],
+              rotate: ["0deg", "0deg", "-45deg"],
+            },
+            close: {
+              top: ["50%", "50%", "100%"],
+              y: ["-50%", "-50%", "-100%"],
+              rotate: ["-45deg", "0deg", "0deg"],
+            },
+          }}
+          transition={shouldReduceMotion ? { duration: 0 } : undefined}
+        />
+      </motion.button>
+      {/* mobile nav */}
+      <motion.div
+        className="md:hidden"
+        animate={toggleNav ? "open" : "close"}
+        initial="close"
+        inert={!toggleNav}
+        aria-hidden={!toggleNav}
+      >
+        <motion.div
+          className="bg-fr-primary h-dvh fixed top-0 right-0 overflow-x-hidden overflow-y-auto overscroll-contain z-50 flex flex-col"
           style={{ width: "0vw" }}
           variants={{
             open: {
@@ -61,7 +185,11 @@ export default function HeaderNav() {
           }}
         >
           {/* Nav Links */}
-          <nav id="mobile-navigation" className="mt-32">
+          <nav
+            id="mobile-navigation"
+            aria-label="Primary"
+            className="mt-32 shrink-0"
+          >
             {/* UL controls the stagger timing for children */}
             <motion.ul
               className="px-8 grid gap-6"
@@ -75,7 +203,7 @@ export default function HeaderNav() {
                 close: {
                   transition: {
                     staggerChildren: shouldReduceMotion ? 0 : 0.01,
-                    staggerDirection: shouldReduceMotion ? 0 : -1, //reverse order on close
+                    staggerDirection: -1,
                   },
                 },
               }}
@@ -108,11 +236,15 @@ export default function HeaderNav() {
                   >
                     <Link
                       href={link.href}
-                      onClick={() => setToggleNav(!toggleNav)}
+                      // onClick={() => setToggleNav(!toggleNav)}
+                      onClick={() => setToggleNav(false)}
                       aria-current={isActive ? "page" : undefined}
-                      className={`font-bold text-xl tracking-tight ${
+                      className={`inline-block rounded-sm font-bold text-xl tracking-tight ${
                         isActive ? "text-fr-accent-two" : "text-fr-white"
-                      } hover:text-fr-accent-two transition-colors duration-150`}
+                      } hover:text-fr-accent-two transition-colors duration-150
+focus-visible:outline-2
+focus-visible:outline-offset-4
+focus-visible:outline-white motion-reduce:transition-none`}
                     >
                       {link.title}
                     </Link>
@@ -122,7 +254,7 @@ export default function HeaderNav() {
             </motion.ul>
           </nav>
           <motion.p
-            className="text-fr-white mobile-nav-message font-bold text-xl absolute bottom-32 left-8"
+            className="text-fr-white mobile-nav-message font-bold text-xl mt-auto px-8 pt-12 pb-16 shrink-0"
             variants={{
               open: {
                 opacity: 1,
@@ -151,87 +283,11 @@ export default function HeaderNav() {
           </motion.p>
         </motion.div>
       </motion.div>
-      {/* nav bars */}
-      <motion.button
-        className={`w-8 h-6 ${
-          toggleNav ? "fixed" : "absolute"
-        } top-10 right-8 cursor-pointer lg:hidden group z-50`}
-        onClick={() => setToggleNav(!toggleNav)}
-        initial={false}
-        type="button"
-        aria-label="Toggle navigation menu"
-        aria-expanded={toggleNav}
-        aria-controls="mobile-navigation"
-        animate={toggleNav ? "open" : "close"}
-      >
-        {/* top bar */}
-        <motion.div
-          className={`w-full h-1.5 rounded-xs ${
-            toggleNav ? "bg-fr-white" : "bg-fr-primary"
-          } group-hover:bg-fr-accent-two group-hover:shadow-xl transition-colors duration-150 absolute`}
-          style={{
-            top: "0%",
-            y: "0%",
-            rotate: "0deg",
-          }}
-          variants={{
-            open: {
-              top: ["0%", "50%", "50%"],
-              y: ["0%", "-50%", "-50%"],
-              rotate: ["0deg", "0deg", "45deg"],
-            },
-            close: {
-              top: ["50%", "50%", "0%"],
-              y: ["-50%", "-50%", "0%"],
-              rotate: ["45deg", "0deg", "0deg"],
-            },
-          }}
-        />
-        {/* middle bar */}
-        <motion.div
-          className={`w-full h-1.5 rounded-xs ${
-            toggleNav ? "bg-fr-white" : "bg-fr-primary"
-          } group-hover:bg-fr-accent-two group-hover:shadow-xl transition-colors duration-150 absolute`}
-          style={{
-            top: "50%",
-            y: "-50%",
-            rotate: "0deg",
-          }}
-          variants={{
-            open: {
-              rotate: ["0deg", "0deg", "45deg"],
-            },
-            close: {
-              rotate: ["45deg", "0deg", "0deg"],
-            },
-          }}
-        />
-        {/* bottom bar */}
-        <motion.div
-          className={`w-full h-1.5 rounded-xs ${
-            toggleNav ? "bg-fr-white" : "bg-fr-primary"
-          } group-hover:bg-fr-accent-two group-hover:shadow-xl transition-colors duration-150 absolute`}
-          style={{
-            top: "100%",
-            y: "-100%",
-            rotate: "0deg",
-          }}
-          variants={{
-            open: {
-              top: ["100%", "50%", "50%"],
-              y: ["-100%", "-50%", "-50%"],
-              rotate: ["0deg", "0deg", "-45deg"],
-            },
-            close: {
-              top: ["50%", "50%", "100%"],
-              y: ["-50%", "-50%", "-100%"],
-              rotate: ["-45deg", "0deg", "0deg"],
-            },
-          }}
-        />
-      </motion.button>
       {/* desktop nav */}
-      <nav className="hidden lg:block w-fit absolute top-11.5 left-[50%] -translate-x-1/2">
+      <nav
+        aria-label="Primary"
+        className="hidden md:block w-fit absolute top-11.5 right-8 lg:left-[50%] lg:-translate-x-1/2"
+      >
         <ul className="flex gap-8">
           {filteredNav.map((link) => {
             const isActive = pathname === link.href;
@@ -240,9 +296,15 @@ export default function HeaderNav() {
                 key={link.href}
                 className={`font-bold hover:text-fr-accent-one cursor-pointer tracking-tight ${
                   isActive ? "text-fr-accent-one" : "text-fr-primary"
-                } transition-colors duration-150`}
+                } transition-colors duration-150 motion-reduce:transition-none`}
               >
-                <Link href={link.href}>{link.title}</Link>
+                <Link
+                  href={link.href}
+                  aria-current={isActive ? "page" : undefined}
+                  className="inline-block rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-fr-primary"
+                >
+                  {link.title}
+                </Link>
               </li>
             );
           })}
@@ -250,7 +312,9 @@ export default function HeaderNav() {
       </nav>
       <Link
         href="/contact"
-        className="hidden lg:block absolute top-5 right-8 bg-fr-accent-one hover:bg-fr-accent-one-dark text-fr-white font-bold rounded-sm px-8 py-4 transition-all duration-300"
+        className="hidden lg:block absolute top-5 right-8 bg-fr-accent-one hover:bg-fr-accent-one-dark text-fr-white font-bold rounded-sm px-8 py-4 transition-all duration-300 focus-visible:outline-2
+focus-visible:outline-offset-4
+focus-visible:outline-fr-primary motion-reduce:transition-none"
       >
         Request Callout
       </Link>
