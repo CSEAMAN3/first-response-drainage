@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 
 export default function TermsAndConditionsPage() {
   return (
-    <main className="min-h-screen">
+    <main id="main-content" tabIndex={-1} className="min-h-screen">
       <div className="px-8 py-16 max-w-200 mx-auto">
         <h1 className="font-bold text-fr-primary text-center text-2xl mb-4">
           1st Response Drainage{" "}

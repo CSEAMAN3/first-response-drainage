@@ -30,7 +30,7 @@ export default async function BlogPage() {
   const recent = blogs.slice(0, 12);
 
   return (
-    <main>
+    <main id="main-content" tabIndex={-1}>
       <StructuredData
         id="breadcrumbs-blog"
         data={buildBreadcrumbSchema([

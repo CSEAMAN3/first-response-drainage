@@ -75,7 +75,7 @@ export default async function LocationPage({ params }: PageProps) {
   const countySlug = countyToSlug(location.county);
 
   return (
-    <main>
+    <main id="main-content" tabIndex={-1}>
       <StructuredData
         id={`breadcrumbs-location-${slug}`}
         data={buildBreadcrumbSchema([

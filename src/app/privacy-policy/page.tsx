@@ -18,7 +18,7 @@ const linkClass = "underline hover:text-fr-accent-one transition duration-300";
 
 export default function PrivacyPolicyPage() {
   return (
-    <main className="min-h-screen">
+    <main id="main-content" tabIndex={-1} className="min-h-screen">
       <div className="text-fr-primary p-8 pt-8 pb-16 max-w-200 mx-auto">
         <h1 className="font-bold text-center text-xl text-balance mb-8">
           Privacy Policy

@@ -30,7 +30,7 @@ export default async function LocationHubPage() {
   ] as const;
 
   return (
-    <main>
+    <main id="main-content" tabIndex={-1}>
       <StructuredData
         id="breadcrumbs-locations"
         data={buildBreadcrumbSchema([

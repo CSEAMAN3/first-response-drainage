@@ -21,7 +21,7 @@ export default async function ContactPage() {
   const reviewsData = await getGoogleReviews();
 
   return (
-    <main>
+    <main id="main-content" tabIndex={-1}>
       <StructuredData
         id="contact-page-schema"
         data={buildContactPageSchema()}

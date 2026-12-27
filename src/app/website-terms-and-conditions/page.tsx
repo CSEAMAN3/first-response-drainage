@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 
 export default function WebsiteTermsAndConditionsPage() {
   return (
-    <main>
+    <main id="main-content" tabIndex={-1}>
       <div className="max-w-200 text-fr-primary px-8 pt-8 pb-16 mx-auto">
         <h1 className="font-bold text-center text-xl text-balance mb-8">
           Website Terms and Conditions

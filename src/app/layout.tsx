@@ -167,7 +167,7 @@ export default function RootLayout({
 }>) {
   return (
     <html
-      lang="en"
+      lang="en-GB"
       data-scroll-behavior="smooth"
       style={{ scrollBehavior: "smooth" }}
     >
@@ -244,6 +244,18 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         <StructuredData id="site-schema" data={siteStructuredData} />
+        <a
+          href="#main-content"
+          className="sr-only focus:not-sr-only
+          focus:fixed focus:top-4 focus:left-4
+          focus:z-100 focus:px-6 focus:py-3
+          focus:bg-fr-primary focus:text-fr-white
+          focus:rounded-sm focus:outline-2
+          focus:outline-offset-2
+          focus:outline-fr-accent-one"
+        >
+          Skip to main content
+        </a>
         <Header />
         <Providers>{children}</Providers>
         <BackToTopButton />

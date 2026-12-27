@@ -85,7 +85,7 @@ export default async function BlogPostPage({ params }: BlogProps) {
   const imagePublicId = imageConfig?.src;
 
   return (
-    <main className="bg-fr-primary">
+    <main id="main-content" tabIndex={-1} className="bg-fr-primary">
       <StructuredData
         id={`blogposting-${slug}`}
         data={buildBlogPostingSchema({

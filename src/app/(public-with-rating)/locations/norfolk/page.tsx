@@ -30,7 +30,7 @@ export default async function NorfolkPage() {
   if (!county) notFound();
 
   return (
-    <main className="min-h-screen">
+    <main id="main-content" tabIndex={-1} className="min-h-screen">
       <StructuredData
         id="breadcrumbs-locations-norfolk"
         data={buildBreadcrumbSchema([

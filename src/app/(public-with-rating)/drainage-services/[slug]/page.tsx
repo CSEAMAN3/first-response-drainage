@@ -78,7 +78,7 @@ export default async function ServicePage({ params }: PageProps) {
   // console.log(service.faqSection.category);
 
   return (
-    <main>
+    <main id="main-content" tabIndex={-1}>
       <StructuredData
         id={`service-schema-${service.slug}`}
         data={buildServiceSchema(service)}

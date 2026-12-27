@@ -27,7 +27,7 @@ export default async function Home() {
     .map(({ question, answer }) => ({ question, answer }));
 
   return (
-    <main>
+    <main id="main-content" tabIndex={-1}>
       <StructuredData
         id={`home-faq`}
         data={buildFaqSchema({

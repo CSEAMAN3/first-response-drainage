@@ -23,7 +23,7 @@ export default function FaqPage() {
   }));
 
   return (
-    <main className="py-8">
+    <main id="main-content" tabIndex={-1} className="py-8">
       <StructuredData
         id="faq-schema"
         data={buildFaqSchema({

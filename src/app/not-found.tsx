@@ -2,7 +2,11 @@ import Link from "next/link";
 
 export default function NotFound() {
   return (
-    <main className="min-h-[80vh] bg-fr-white px-8 pt-[10vh]">
+    <main
+      id="main-content"
+      tabIndex={-1}
+      className="min-h-[80vh] bg-fr-white px-8 pt-[10vh]"
+    >
       <h1 className="text-fr-primary text-center font-bold text-xl sm:text-2xl mb-2">
         Oh No.... This Page Has a Blockage
       </h1>

@@ -33,7 +33,7 @@ export default async function DrainageServicesPage() {
     { label: "Domestic & commercial", iconKey: "phone" },
   ] as const;
   return (
-    <main className="min-h-screen">
+    <main id="main-content" tabIndex={-1} className="min-h-screen">
       <StructuredData
         id="drainage-services-schema"
         data={buildServicesListSchema(services)}
