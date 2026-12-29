@@ -12,6 +12,8 @@ import StructuredData from "@/components/StructuredData";
 import { buildFaqSchema } from "@/lib/schema/faqSchema";
 import { buildBreadcrumbSchema } from "@/lib/schema/breadcrumbSchema";
 import { getGoogleReviews } from "@/lib/googleReviews";
+import { serviceBenefits } from "@/lib/serviceBenefits";
+import Scrollbar from "@/components/Scrollbar";
 
 const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.1stresponsedrainage.co.uk";
@@ -58,6 +60,7 @@ export default async function CambridgeshirePage() {
         reviewsData={reviewsData}
         alt="A drainage engineer unblocking a blocked drain a night"
       />
+      <Scrollbar items={serviceBenefits} className="bg-fr-primary-mid py-2" />
       <Reviews reviewsData={reviewsData} />
       <ServicesSlider
         heading={county.services.heading}

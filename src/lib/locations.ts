@@ -15,7 +15,7 @@ export const locations: Location[] = [
     heroSection: {
       heading: "Drain Unblocking & Drainage Services in Cambridge",
       paragraph:
-        "Fast, reliable drain unblocking in Cambridge and surrounding areas. Whether you have blocked drains or need a CCTV drain survey or specialist drain repairs, we're available 24/7 with no callout fees.",
+        "Fast, reliable drainage services across Cambridge and surrounding areas. From blocked drains and CCTV drain surveys to specialist drain repairs, we're available 24/7 with no callout fees.",
       photo: "cambridge",
       alt: "Aerial view overlooking Cambridge",
     },

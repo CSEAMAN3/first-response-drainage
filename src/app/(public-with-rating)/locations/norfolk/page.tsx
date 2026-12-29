@@ -11,6 +11,8 @@ import { Metadata } from "next";
 import StructuredData from "@/components/StructuredData";
 import { buildBreadcrumbSchema } from "@/lib/schema/breadcrumbSchema";
 import { getGoogleReviews } from "@/lib/googleReviews";
+import Scrollbar from "@/components/Scrollbar";
+import { serviceBenefits } from "@/lib/serviceBenefits";
 
 const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.1stresponsedrainage.co.uk";
@@ -46,6 +48,7 @@ export default async function NorfolkPage() {
         reviewsData={reviewsData}
         alt="A drainage engineer unblocking a blocked drain a night"
       />
+      <Scrollbar items={serviceBenefits} className="bg-fr-primary-mid py-2" />
       <Reviews reviewsData={reviewsData} />
       <ServicesSlider
         heading={county.services.heading}

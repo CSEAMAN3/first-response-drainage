@@ -8,6 +8,7 @@ import StructuredData from "@/components/StructuredData";
 import { buildBreadcrumbSchema } from "@/lib/schema/breadcrumbSchema";
 import ReviewCount from "@/components/ReviewCount";
 import { getGoogleReviews } from "@/lib/googleReviews";
+import { serviceBenefits } from "@/lib/serviceBenefits";
 
 const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.1stresponsedrainage.co.uk";
@@ -21,13 +22,6 @@ export const metadata: Metadata = {
 
 export default async function LocationHubPage() {
   const reviewsData = await getGoogleReviews();
-
-  const items = [
-    { label: "No callout fees", iconKey: "badge" },
-    { label: "Local engineers", iconKey: "building" },
-    { label: "Fast response", iconKey: "clock" },
-    { label: "Domestic & commercial", iconKey: "phone" },
-  ] as const;
 
   return (
     <main id="main-content" tabIndex={-1}>
@@ -50,7 +44,7 @@ export default async function LocationHubPage() {
         </p>
         <CoverageChecker classes={false} />
       </div>
-      <Scrollbar items={items} className="bg-fr-primary-mid py-2" />
+      <Scrollbar items={serviceBenefits} className="bg-fr-primary-mid py-2" />
       {/* directory section */}
       <DirectoryMain />
       {/* service availabilty section */}

@@ -11,16 +11,10 @@ import StructuredData from "@/components/StructuredData";
 import { buildFaqSchema } from "@/lib/schema/faqSchema";
 import { faQuestions } from "@/lib/faQuestion";
 import { getGoogleReviews } from "@/lib/googleReviews";
+import { serviceBenefits } from "@/lib/serviceBenefits";
 
 export default async function Home() {
   const reviewsData = await getGoogleReviews();
-
-  const items = [
-    { label: "No callout fees", iconKey: "badge" },
-    { label: "Local engineers", iconKey: "building" },
-    { label: "Fast response", iconKey: "clock" },
-    { label: "Domestic & commercial", iconKey: "phone" },
-  ] as const;
 
   const homeFaqs = faQuestions
     .filter((q) => q.category === "main")
@@ -37,7 +31,7 @@ export default async function Home() {
         })}
       />
       <AlternativeHero reviewsData={reviewsData} />
-      <Scrollbar items={items} className="bg-fr-primary-dark py-2" />
+      <Scrollbar items={serviceBenefits} className="bg-fr-primary-dark py-2" />
       <Reviews reviewsData={reviewsData} />
       <ServicesSlider
         headingOpening="Keeping Your Drains"

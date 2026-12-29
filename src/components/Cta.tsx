@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { FaPhoneAlt } from "react-icons/fa";
+import { LuPhoneCall } from "react-icons/lu";
 
 interface CtaProps {
   heading: string;
@@ -48,7 +48,7 @@ export default function Cta({ heading, paragraph, classes }: CtaProps) {
               : "focus-visible:outline-fr-primary"
           }`}
         >
-          <FaPhoneAlt aria-hidden="true" className="shrink-0" size={12} />
+          <LuPhoneCall aria-hidden="true" className="shrink-0" size={16} />
           07537 149523
         </a>
 

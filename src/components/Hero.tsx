@@ -6,7 +6,7 @@ import {
 } from "@/lib/firstResponseImages";
 import ReviewCount from "./ReviewCount";
 import { GoogleReviewsPayload } from "@/lib/googleReviews";
-import { FaPhoneAlt } from "react-icons/fa";
+import { LuPhoneCall } from "react-icons/lu";
 
 interface HeroProps {
   heading: string;
@@ -27,7 +27,7 @@ export default function Hero({
     <section className="relative overflow-hidden">
       <div className="relative z-10 grid items-center w-full overflow-hidden bg-fr-primary px-8 py-16 md:h-[50vw] md:min-h-120 md:w-2/3 md:max-w-130 md:rounded-r-full lg:h-125 lg:max-h-125 lg:min-h-125 lg:w-1/2 lg:max-w-200">
         <div>
-          <h1 className="mb-2 max-w-[36ch] text-balance tracking-tight text-2xl leading-tight font-bold text-fr-white md:max-w-[28ch] lg:max-w-[36ch]">
+          <h1 className="mb-2 max-w-[36ch] text-balance tracking-tight text-3xl leading-tight font-bold text-fr-white md:max-w-[26ch] lg:max-w-[26ch]">
             {heading}
           </h1>
 
@@ -42,7 +42,11 @@ export default function Hero({
               aria-label="Call First Response Drainage on 07537 149523"
               className="flex gap-x-2 place-content-center w-full font-bold text-fr-white transition-colors duration-300 bg-fr-accent-one px-6 py-4 rounded-sm h-fit hover:bg-fr-accent-one-dark"
             >
-              <FaPhoneAlt className="mt-1.5" size="12" />
+              <LuPhoneCall
+                className="mt-1 shrink-0"
+                size={16}
+                aria-hidden="true"
+              />
               07537 149523
             </a>
 

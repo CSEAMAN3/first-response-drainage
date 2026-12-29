@@ -14,6 +14,7 @@ import { buildFaqSchema } from "@/lib/schema/faqSchema";
 import { buildBreadcrumbSchema } from "@/lib/schema/breadcrumbSchema";
 import { faQuestions } from "@/lib/faQuestion";
 import { getGoogleReviews } from "@/lib/googleReviews";
+import { serviceBenefits } from "@/lib/serviceBenefits";
 
 type PageProps = {
   params: Promise<{ slug: string }>;
@@ -68,13 +69,6 @@ export default async function ServicePage({ params }: PageProps) {
     (q) => q.category === service.faqSection.category,
   );
 
-  const items = [
-    { label: "No callout fees", iconKey: "badge" },
-    { label: "Local engineers", iconKey: "building" },
-    { label: "Fast response", iconKey: "clock" },
-    { label: "Domestic & commercial", iconKey: "phone" },
-  ] as const;
-
   // console.log(service.faqSection.category);
 
   return (
@@ -107,7 +101,7 @@ export default async function ServicePage({ params }: PageProps) {
         alt={service.hero.photo.alt}
         reviewsData={reviewsData}
       />
-      <Scrollbar items={items} className="bg-fr-primary-mid py-2" />
+      <Scrollbar items={serviceBenefits} className="bg-fr-primary-mid py-2" />
       {/* Problem Section */}
       <ServiceProblems
         heading={service.problemSection.heading}

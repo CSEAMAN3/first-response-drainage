@@ -12,6 +12,7 @@ import { buildBreadcrumbSchema } from "@/lib/schema/breadcrumbSchema";
 import { services } from "@/lib/services";
 import ReviewCount from "@/components/ReviewCount";
 import { getGoogleReviews } from "@/lib/googleReviews";
+import { serviceBenefits } from "@/lib/serviceBenefits";
 
 const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.1stresponsedrainage.co.uk";
@@ -26,12 +27,6 @@ export const metadata: Metadata = {
 export default async function DrainageServicesPage() {
   const reviewsData = await getGoogleReviews();
 
-  const items = [
-    { label: "No callout fees", iconKey: "badge" },
-    { label: "Local engineers", iconKey: "building" },
-    { label: "Fast response", iconKey: "clock" },
-    { label: "Domestic & commercial", iconKey: "phone" },
-  ] as const;
   return (
     <main id="main-content" tabIndex={-1} className="min-h-screen">
       <StructuredData
@@ -69,7 +64,7 @@ export default async function DrainageServicesPage() {
           Call today on 07537149523
         </a>
       </section>
-      <Scrollbar items={items} className="bg-fr-primary-mid py-2" />
+      <Scrollbar items={serviceBenefits} className="bg-fr-primary-mid py-2" />
       <ServicesSlider
         heading="1st Response Drainage Services"
         paragraph="Explore our full range of professional drainage services, designed to resolve problems quickly and keep drainage systems working reliably."

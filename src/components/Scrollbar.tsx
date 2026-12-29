@@ -2,15 +2,23 @@
 
 import { useState, useEffect } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
-import { LuPhoneCall, LuClock, LuBadgeCheck, LuDrill } from "react-icons/lu";
+import {
+  LuBuilding2,
+  LuClock,
+  LuBadgeCheck,
+  LuDrill,
+  LuPause,
+  LuPlay,
+} from "react-icons/lu";
+import type { IconType } from "react-icons";
 
-type IconKey = "badge" | "building" | "clock" | "phone";
+type IconKey = "badge" | "drill" | "clock" | "building";
 
-const ICONS: Record<IconKey, React.ComponentType<{ className?: string }>> = {
+const ICONS: Record<IconKey, IconType> = {
   badge: LuBadgeCheck,
-  building: LuDrill,
+  drill: LuDrill,
   clock: LuClock,
-  phone: LuPhoneCall,
+  building: LuBuilding2,
 };
 
 interface ScrollItem {
@@ -31,8 +39,27 @@ export default function Scrollbar({
 }: ScrollbarProps) {
   const shouldReduceMotion = useReducedMotion();
   const [index, setIndex] = useState(0);
+  const [isPaused, setIsPaused] = useState(false);
+  const [isMobile, setIsMobile] = useState(false);
 
-  const canAnimate = items.length > 1 && !shouldReduceMotion;
+  const canAnimate =
+    isMobile && items.length > 1 && !shouldReduceMotion && !isPaused;
+
+  useEffect(() => {
+    const mediaQuery = window.matchMedia("(width < 48rem)");
+
+    const handleChange = () => {
+      setIsMobile(mediaQuery.matches);
+    };
+
+    handleChange();
+
+    mediaQuery.addEventListener("change", handleChange);
+
+    return () => {
+      mediaQuery.removeEventListener("change", handleChange);
+    };
+  }, []);
 
   useEffect(() => {
     if (!canAnimate) return;
@@ -49,42 +76,76 @@ export default function Scrollbar({
 
   return (
     <div className={className}>
-      <div className="md:hidden overflow-hidden">
+      <div className="md:hidden motion-reduce:hidden overflow-hidden px-8">
         <div className="relative h-8">
           <AnimatePresence mode="wait" initial={false}>
             <motion.div
+              aria-hidden="true"
               key={current?.label}
               initial={{ y: 18, opacity: 0 }}
               animate={{ y: 0, opacity: 1 }}
               exit={{ y: -18, opacity: 0 }}
               transition={{ duration: 0.35, ease: "easeOut" }}
-              className="absolute inset-0 flex items-center justify-center gap-2"
+              className="absolute inset-0 flex items-center justify-center gap-2 px-10"
             >
-              {CurrentIcon && <CurrentIcon className="w-4 h-4 text-fr-white" />}
+              {CurrentIcon && (
+                <CurrentIcon
+                  aria-hidden="true"
+                  className="w-4 h-4 shrink-0 text-fr-white"
+                />
+              )}
               <span className="text-sm tracking-tight font-bold text-fr-white/90">
                 {current?.label}
               </span>
             </motion.div>
           </AnimatePresence>
+
+          {items.length > 1 && (
+            <button
+              type="button"
+              onClick={() => setIsPaused((prev) => !prev)}
+              aria-label={
+                isPaused
+                  ? "Resume benefits rotation"
+                  : "Pause benefits rotation"
+              }
+              className="absolute right-2 top-1/2 z-10 flex size-8 -translate-y-1/2 cursor-pointer items-center justify-center rounded-sm text-fr-white transition-colors hover:text-fr-accent-two focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-fr-white"
+            >
+              {isPaused ? (
+                <LuPlay aria-hidden="true" className="size-4" />
+              ) : (
+                <LuPause aria-hidden="true" className="size-4" />
+              )}
+            </button>
+          )}
         </div>
       </div>
 
-      <div className="hidden md:flex items-center justify-center gap-12 lg:gap-16 xl:gap-24">
+      <ul
+        role="list"
+        className="sr-only motion-reduce:not-sr-only motion-reduce:grid motion-reduce:mx-auto motion-reduce:w-fit grid-cols-2 gap-x-4 gap-y-3 md:not-sr-only md:flex md:items-center md:justify-center md:gap-12 lg:gap-16 xl:gap-24"
+      >
         {items.map(({ label, iconKey }) => {
           const Icon = iconKey ? ICONS[iconKey] : null;
+
           return (
-            <div
+            <li
               key={label}
-              className="flex items-center gap-2 whitespace-nowrap"
+              className="flex items-center justify-start gap-2 md:justify-center md:whitespace-nowrap"
             >
-              {Icon && <Icon className="w-4 h-4 text-fr-white" />}
+              {Icon && (
+                <Icon
+                  aria-hidden="true"
+                  className="w-4 h-4 shrink-0 text-fr-white"
+                />
+              )}
               <span className="text-sm tracking-tight font-bold text-white">
                 {label}
               </span>
-            </div>
+            </li>
           );
         })}
-      </div>
+      </ul>
     </div>
   );
 }

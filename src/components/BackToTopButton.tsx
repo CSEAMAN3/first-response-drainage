@@ -22,7 +22,7 @@ export default function BackToTopButton() {
   return (
     <button
       onClick={scrollToTop}
-      className={`fixed z-30 font-semibold hover:bg-fr-accent-two bottom-10 right-5 p-4 rounded-full bg-fr-accent-one text-fr-white shadow-lg transition-opacity duration-300 border-2 border-fr-primary-dark cursor-pointer ${
+      className={`fixed z-30 font-semibold hover:bg-fr-accent-one-dark bottom-10 right-5 p-4 rounded-full bg-fr-primary-dark text-fr-white shadow-lg transition-opacity duration-300 border-2 border-fr-accent-two cursor-pointer ${
         isVisible ? "opacity-100" : "opacity-0 pointer-events-none"
       }`}
       aria-label="Back to top"

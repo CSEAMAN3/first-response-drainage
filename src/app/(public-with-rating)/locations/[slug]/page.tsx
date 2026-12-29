@@ -14,6 +14,7 @@ import { buildFaqSchema } from "@/lib/schema/faqSchema";
 import { countyToSlug } from "@/utils/countyToSlug";
 import { buildBreadcrumbSchema } from "@/lib/schema/breadcrumbSchema";
 import { getGoogleReviews } from "@/lib/googleReviews";
+import { serviceBenefits } from "@/lib/serviceBenefits";
 
 type PageProps = {
   params: Promise<{ slug: string }>;
@@ -65,13 +66,6 @@ export default async function LocationPage({ params }: PageProps) {
 
   const reviewsData = await getGoogleReviews();
 
-  const items = [
-    { label: "No callout fees", iconKey: "badge" },
-    { label: "Local engineers", iconKey: "building" },
-    { label: "Fast response", iconKey: "clock" },
-    { label: "Domestic & commercial", iconKey: "phone" },
-  ] as const;
-
   const countySlug = countyToSlug(location.county);
 
   return (
@@ -104,7 +98,7 @@ export default async function LocationPage({ params }: PageProps) {
         reviewsData={reviewsData}
         alt={location.heroSection.alt}
       />
-      <Scrollbar items={items} className="bg-fr-primary-mid py-2" />
+      <Scrollbar items={serviceBenefits} className="bg-fr-primary-mid py-2" />
       {/* Reviews Section */}
       <Reviews reviewsData={reviewsData} />
       {/* services section */}
