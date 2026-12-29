@@ -104,7 +104,7 @@ export default function ReviewSlider({ reviews }: ReviewSliderProps) {
         key={review}
         role="img"
         aria-label={`Rated ${rating} out of 5 stars`}
-        className="flex text-xl mb-4 transition-opacity duration-300"
+        className="flex text-xl mb-4"
       >
         {Array.from({ length: fullStars }).map((_, i) => (
           <MdStarRate
@@ -121,7 +121,7 @@ export default function ReviewSlider({ reviews }: ReviewSliderProps) {
       </div>
       <p
         id={reviewTextId}
-        className={`font-light mb-4 text-sm transition-all duration-300 ${expanded ? "" : "line-clamp-2"}`}
+        className={`font-light mb-4 text-sm ${expanded ? "" : "line-clamp-2"}`}
       >
         {reviews[review].text}
       </p>
@@ -130,7 +130,7 @@ export default function ReviewSlider({ reviews }: ReviewSliderProps) {
         aria-expanded={expanded}
         aria-controls={reviewTextId}
         onClick={() => setExpanded((prev) => !prev)}
-        className="font-bold text-sm cursor-pointer hover:text-fr-accent-one transition-colors duration-300 mb-8 tracking-tight min-h-6 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-fr-primary"
+        className="font-bold text-sm cursor-pointer hover:text-fr-accent-one motion-safe:transition-colors duration-300 mb-8 tracking-tight min-h-6 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-fr-primary"
       >
         {expanded ? "Read Less" : "Read More"}
       </button>
@@ -139,7 +139,7 @@ export default function ReviewSlider({ reviews }: ReviewSliderProps) {
           type="button"
           onClick={previousReview}
           aria-label="Previous review"
-          className="inline-flex items-center gap-1 min-h-6 rounded-sm hover:text-fr-accent-one cursor-pointer tracking-tight transition-colors duration-300 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-fr-primary"
+          className="inline-flex items-center gap-1 min-h-6 rounded-sm hover:text-fr-accent-one cursor-pointer tracking-tight motion-safe:transition-colors duration-300 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-fr-primary"
         >
           <LuChevronLeft aria-hidden="true" className="size-4" />
           Previous
@@ -149,7 +149,7 @@ export default function ReviewSlider({ reviews }: ReviewSliderProps) {
           type="button"
           onClick={nextReview}
           aria-label="Next review"
-          className="inline-flex items-center gap-1 min-h-6 rounded-sm hover:text-fr-accent-one cursor-pointer tracking-tight transition-colors duration-300 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-fr-primary"
+          className="inline-flex items-center gap-1 min-h-6 rounded-sm hover:text-fr-accent-one cursor-pointer tracking-tight motion-safe:transition-colors duration-300 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-fr-primary"
         >
           Next
           <LuChevronRight aria-hidden="true" className="size-4" />
