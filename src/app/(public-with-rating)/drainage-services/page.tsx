@@ -64,7 +64,7 @@ export default async function DrainageServicesPage() {
           Call today on 07537149523
         </a>
       </section>
-      <Scrollbar items={serviceBenefits} className="bg-fr-primary-mid py-2" />
+      <Scrollbar items={serviceBenefits} className="bg-fr-primary-dark py-2" />
       <ServicesSlider
         heading="1st Response Drainage Services"
         paragraph="Explore our full range of professional drainage services, designed to resolve problems quickly and keep drainage systems working reliably."

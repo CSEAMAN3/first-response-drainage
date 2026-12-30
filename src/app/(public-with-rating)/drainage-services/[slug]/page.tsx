@@ -101,7 +101,7 @@ export default async function ServicePage({ params }: PageProps) {
         alt={service.hero.photo.alt}
         reviewsData={reviewsData}
       />
-      <Scrollbar items={serviceBenefits} className="bg-fr-primary-mid py-2" />
+      <Scrollbar items={serviceBenefits} className="bg-fr-primary-dark py-2" />
       {/* Problem Section */}
       <ServiceProblems
         heading={service.problemSection.heading}

@@ -44,7 +44,7 @@ export default async function LocationHubPage() {
         </p>
         <CoverageChecker classes={false} />
       </div>
-      <Scrollbar items={serviceBenefits} className="bg-fr-primary-mid py-2" />
+      <Scrollbar items={serviceBenefits} className="bg-fr-primary-dark py-2" />
       {/* directory section */}
       <DirectoryMain />
       {/* service availabilty section */}

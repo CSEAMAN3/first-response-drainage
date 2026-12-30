@@ -12,10 +12,7 @@ export default function ServicesSlider({
   paragraph,
 }: ServicesSliderProps) {
   return (
-    <section
-      className="bg-fr-light-grey"
-      aria-labelledby="drainage-services-heading"
-    >
+    <section className="" aria-labelledby="drainage-services-heading">
       <div className="px-8 py-8 md:py-16 max-w-300 mx-auto">
         <h2
           id="drainage-services-heading"

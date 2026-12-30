@@ -48,7 +48,7 @@ export default async function NorfolkPage() {
         reviewsData={reviewsData}
         alt="A drainage engineer unblocking a blocked drain a night"
       />
-      <Scrollbar items={serviceBenefits} className="bg-fr-primary-mid py-2" />
+      <Scrollbar items={serviceBenefits} className="bg-fr-primary-dark py-2" />
       <Reviews reviewsData={reviewsData} />
       <ServicesSlider
         heading={county.services.heading}

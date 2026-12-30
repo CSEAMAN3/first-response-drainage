@@ -98,7 +98,7 @@ export default async function LocationPage({ params }: PageProps) {
         reviewsData={reviewsData}
         alt={location.heroSection.alt}
       />
-      <Scrollbar items={serviceBenefits} className="bg-fr-primary-mid py-2" />
+      <Scrollbar items={serviceBenefits} className="bg-fr-primary-dark py-2" />
       {/* Reviews Section */}
       <Reviews reviewsData={reviewsData} />
       {/* services section */}

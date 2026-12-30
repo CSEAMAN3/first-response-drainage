@@ -46,7 +46,7 @@ const serviceLinks = [
 
 export default function Footer() {
   return (
-    <footer className="bg-fr-primary-dark [&_a:focus-visible]:outline-2 [&_a:focus-visible]:outline-offset-4 [&_a:focus-visible]:outline-fr-white [&_button:focus-visible]:outline-2 [&_button:focus-visible]:outline-offset-4 [&_button:focus-visible]:outline-fr-white">
+    <footer className="bg-fr-primary [&_a:focus-visible]:outline-2 [&_a:focus-visible]:outline-offset-4 [&_a:focus-visible]:outline-fr-white [&_button:focus-visible]:outline-2 [&_button:focus-visible]:outline-offset-4 [&_button:focus-visible]:outline-fr-white">
       <div className="px-8 py-8 max-w-300 mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-[1.2fr_0.75fr_1.05fr] gap-x-8 gap-y-8 md:gap-y-12 lg:gap-y-16 items-start">
           {/* company info */}
