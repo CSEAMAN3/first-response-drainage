@@ -144,7 +144,7 @@ export default function Reviews({ reviewsData }: ReviewsProps) {
           <div className="grid grid-cols-1 md:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] items-center gap-8">
             <div className="place-content-center">
               {hasRating && (
-                <div className="flex flex-col items-start gap-2 mb-6">
+                <div className="flex flex-col items-start gap-2 mb-5">
                   <div className="flex items-center gap-1">
                     <span className="text-xs font-semibold tracking-tight mt-1">
                       Reviews from
