@@ -58,12 +58,10 @@ export async function sendEmail(data: ContactFormInputs) {
     };
   } catch (error) {
     console.error("Resend send error:", error);
-    const message =
-      error instanceof Error
-        ? error.message
-        : typeof error === "string"
-          ? error
-          : JSON.stringify(error);
-    return { success: false, error: message };
+
+    return {
+      success: false,
+      error: "Unable to send email. Please try again.",
+    };
   }
 }
