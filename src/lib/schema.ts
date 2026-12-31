@@ -6,7 +6,7 @@ const trimmedString = (label: string, min = 1, max = 100) =>
     .transform((v) => v.trim())
     .refine((v) => v.length >= min, { message: `${label} is required` })
     .refine((v) => v.length <= max, {
-      message: `${label} must be ${max} characters of less`,
+      message: `${label} must be ${max} characters or less`,
     });
 
 const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
