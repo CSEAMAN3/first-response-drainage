@@ -72,8 +72,14 @@ export const firstResponseImages = {
     height: 1560,
   },
   // blogs
+  winterDrain: {
+    src: "winter-drain_sfgyma.webp",
+    alt: "Snow-covered outside drainage gully during winter",
+    width: 1254,
+    height: 836,
+  },
   heavyRainDrainage: {
-    src: "heavy-rain-blocked-drain_kivqwx",
+    src: "heavy-rain-blocked-drain_kivqwx.webp",
     alt: "Heavy autumn rain flooding a road affecting the drainage to nearby properties.",
     width: 1254,
     height: 836,
