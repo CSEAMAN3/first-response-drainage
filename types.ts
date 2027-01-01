@@ -27,6 +27,7 @@ export type HelpBullets = {
 
 export type Service = {
   service: string;
+  cardHeading: string;
   slug: string;
   modified: string;
   serviceAreaGraphic: string;

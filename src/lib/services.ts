@@ -3,6 +3,7 @@ import { Service } from "../../types";
 export const services: Service[] = [
   {
     service: "Blocked Drains & Drain Unblocking",
+    cardHeading: "Drain Unblocking",
     slug: "blocked-drains",
     modified: "2026-05-01",
     serviceAreaGraphic: "blocked-drains-white",
@@ -100,7 +101,7 @@ export const services: Service[] = [
     },
     carousel: {
       paragraph:
-        "Fast drain unblocking for blocked toilets, sinks, baths, showers and external drainage systems.",
+        "Clear blocked toilets, sinks, baths, showers and external drains to restore normal flow.",
       price: "From £95 +VAT",
       terms: "Terms and conditions apply",
       photo: "drainageEngineer",
@@ -108,6 +109,7 @@ export const services: Service[] = [
   },
   {
     service: "CCTV Drain Surveys",
+    cardHeading: "CCTV Drain Surveys",
     slug: "cctv-drainage-surveys",
     modified: "2026-05-01",
     serviceAreaGraphic: "cctv-survey-white",
@@ -209,7 +211,7 @@ export const services: Service[] = [
     },
     carousel: {
       paragraph:
-        "CCTV drain surveys for homebuyers, drainage investigations and insurance claims, identifying hidden defects and blockages.",
+        "CCTV surveys for homebuyers, insurance claims and investigating hidden drainage defects.",
       price: "From £190 +VAT",
       terms: "Terms and conditions apply",
       photo: "cctvSurvey",
@@ -217,6 +219,7 @@ export const services: Service[] = [
   },
   {
     service: "High Pressure Drain Jetting",
+    cardHeading: "High-Pressure Jetting",
     slug: "high-pressure-water-jetting",
     modified: "2026-05-01",
     serviceAreaGraphic: "water-jetting-white",
@@ -320,7 +323,7 @@ export const services: Service[] = [
     },
     carousel: {
       paragraph:
-        "High-pressure water jetting removes stubborn blockages, grease, silt and debris to restore drainage flow.",
+        "High-pressure water jetting removes grease, silt and stubborn blockages to restore flow.",
       price: "From £95 +VAT",
       terms: "Terms and conditions apply",
       photo: "waterJetting",
@@ -328,6 +331,7 @@ export const services: Service[] = [
   },
   {
     service: "Drain Repairs & No-Dig Relining",
+    cardHeading: "Drain Repairs",
     slug: "patch-liners-and-no-dig-repairs",
     modified: "2026-05-01",
     serviceAreaGraphic: "patch-lining-white",
@@ -427,7 +431,7 @@ export const services: Service[] = [
     },
     carousel: {
       paragraph:
-        "Repair cracked and damaged drains using specialist patch liners and no-dig techniques, avoiding unnecessary excavation.",
+        "Repair cracked or damaged pipes internally using specialist no-dig patch lining techniques.",
       price: "From £275 +VAT",
       terms: "Terms and conditions apply",
       photo: "patchLining",
@@ -435,6 +439,7 @@ export const services: Service[] = [
   },
   {
     service: "Tree Root Removal From Drains",
+    cardHeading: "Tree Root Removal",
     slug: "root-intrusion-removal",
     modified: "2026-05-01",
     serviceAreaGraphic: "root-intrusion-white",
@@ -526,7 +531,7 @@ export const services: Service[] = [
     },
     carousel: {
       paragraph:
-        "Specialist root cutting removes tree root intrusion from drainage pipes, clearing obstructions and restoring flow.",
+        "Remove tree roots from underground drains to clear obstructions and restore normal flow.",
       price: "Prices Vary",
       terms: "Custom Pricing Applies",
       photo: "rootIntrusion",
@@ -534,6 +539,7 @@ export const services: Service[] = [
   },
   {
     service: "Commercial Drainage Services",
+    cardHeading: "Commercial Drainage",
     slug: "commercial-drainage",
     modified: "2026-05-01",
     serviceAreaGraphic: "commercial-drainage-white",
@@ -636,7 +642,7 @@ export const services: Service[] = [
     },
     carousel: {
       paragraph:
-        "Commercial drain unblocking, inspections and preventative maintenance for businesses, hospitality venues and commercial premises.",
+        "Drain clearance, repairs and maintenance for businesses, landlords and managed properties.",
       price: "From £115 +VAT",
       terms: "Terms and conditions apply",
       photo: "commercialDrainage",
@@ -644,6 +650,7 @@ export const services: Service[] = [
   },
   {
     service: "Drain Tracing & Location",
+    cardHeading: "Drain Tracing & Location",
     slug: "sonde-and-tracing",
     modified: "2026-05-01",
     // update graphic
@@ -743,7 +750,7 @@ export const services: Service[] = [
     },
     carousel: {
       paragraph:
-        "Specialist sonde tracing locates underground drainage pipes, identifying routes, depths and connection points without unnecessary excavation.",
+        "Locate underground drain routes, depths and connections without unnecessary excavation.",
       price: "Prices Vary",
       terms: "Custom Pricing Applies",
       photo: "sondeTrace",
