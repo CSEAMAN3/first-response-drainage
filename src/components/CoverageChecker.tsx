@@ -52,7 +52,7 @@ export default function CoverageChecker({ classes }: CoverageCheckerProps) {
 
         <button
           type="submit"
-          className="font-bold bg-fr-accent-one text-fr-white px-6 py-3 rounded-sm hover:bg-fr-accent-one-mid transition cursor-pointer w-full tracking-tight"
+          className={`font-bold bg-fr-accent-one text-fr-white px-6 py-3 rounded-sm hover:bg-fr-primary-dark transition cursor-pointer w-full tracking-tight ${classes ? "" : "ring-1 ring-inset ring-fr-white"}`}
         >
           Check
         </button>

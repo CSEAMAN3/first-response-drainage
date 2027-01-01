@@ -80,6 +80,7 @@ interface ReviewCountProps {
   classes?: boolean;
   altClasses?: boolean;
   addAltClasses?: boolean;
+  newAltClasses?: boolean;
 }
 
 export default function ReviewCount({
@@ -87,6 +88,7 @@ export default function ReviewCount({
   classes,
   altClasses,
   addAltClasses,
+  newAltClasses,
 }: ReviewCountProps) {
   const rating = reviewsData.rating;
   const total = reviewsData.user_ratings_total;
@@ -103,7 +105,7 @@ export default function ReviewCount({
         classes ? "w-fit mx-auto justify-center lg:mx-0 lg:justify-start" : ""
       } ${altClasses ? "sm:w-fit mx-auto justify-center" : ""} ${
         addAltClasses ? "w-fit mx-auto justify-center" : ""
-      }`}
+      } ${newAltClasses ? "sm:w-fit sm:mx-auto" : ""}`}
     >
       <div className="flex shrink-0" aria-hidden="true">
         {Array.from({ length: fullStars }).map((_, i) => (

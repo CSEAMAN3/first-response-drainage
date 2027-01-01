@@ -36,11 +36,11 @@ export default function Hero({
           <p className="mb-8 max-w-[80ch] text-pretty font-light text-fr-white md:max-w-[46ch] lg:max-w-[50ch]">
             {paraOne}
           </p>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 md:max-w-100">
+          {/* <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 md:max-w-100">
             <a
               href="tel:+447537149523"
               aria-label="Call First Response Drainage on 07537 149523"
-              className="flex gap-x-2 place-content-center w-full font-bold text-fr-white transition-colors duration-300 bg-fr-accent-one px-6 py-4 rounded-sm h-fit hover:bg-fr-accent-one-dark"
+              className="flex gap-x-2 place-content-center w-full font-bold text-fr-white transition-colors duration-300 bg-fr-accent-one px-6 py-4 rounded-sm h-fit hover:bg-fr-accent-one-dark ring-1 ring-inset ring-fr-white"
             >
               <LuPhoneCall
                 className="mt-1 shrink-0"
@@ -52,10 +52,40 @@ export default function Hero({
 
             <Link
               href="/contact"
-              className="mb-6 block w-full text-center cursor-pointer rounded-sm px-6 py-4 font-bold text-fr-white ring-2 ring-inset ring-fr-white transition-all duration-300 hover:ring-fr-accent-two hover:text-fr-accent-two"
+              className="mb-6 block w-full text-center cursor-pointer rounded-sm px-6 py-4 font-bold text-fr-white ring-1 ring-inset ring-fr-white transition-all duration-300 hover:ring-fr-accent-two hover:text-fr-accent-two"
             >
               Request a Callout
             </Link>
+          </div> */}
+          <div className="flex flex-col gap-2 mb-8 items-start">
+            <a
+              href="tel:+447537149523"
+              aria-label="Call First Response Drainage on 07537 149523"
+              // className="flex gap-x-2 place-content-center w-full font-bold text-fr-white transition-colors duration-300 bg-fr-accent-one px-6 py-4 rounded-sm h-fit hover:bg-fr-accent-one-dark ring-1 ring-inset ring-fr-white max-w-80 tracking-tight"
+              className="
+  inline-flex items-center justify-center gap-3
+  w-full max-w-80 min-h-14
+  rounded-sm px-6 py-4
+  bg-fr-accent-one text-fr-white
+  text-lg font-bold tracking-tight
+  ring-1 ring-inset ring-fr-white
+  hover:bg-fr-primary-dark
+  focus-visible:outline-2
+  focus-visible:outline-offset-4
+  focus-visible:outline-fr-white
+  motion-safe:transition-colors duration-300
+"
+            >
+              <LuPhoneCall
+                className="mt-1 shrink-0"
+                size={16}
+                aria-hidden="true"
+              />
+              Call 07537 149523
+            </a>
+            <p className="text-fr-white text-center max-w-80 text-sm w-full">
+              Available 24/7 &#183; No call out fees
+            </p>
           </div>
         </div>
       </div>

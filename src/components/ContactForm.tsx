@@ -214,7 +214,7 @@ export default function ContactForm() {
             )}
           </div>
           <button
-            className="font-bold bg-fr-accent-one text-fr-white px-8 py-4 rounded-sm hover:bg-fr-accent-one-mid cursor-pointer transition-colors duration-150 block md:w-full"
+            className="font-bold bg-fr-accent-one text-fr-white px-8 py-4 rounded-sm hover:bg-fr-primary-dark cursor-pointer transition-colors duration-150 block md:w-full"
             disabled={isSubmitting}
           >
             {isSubmitting ? "sending..." : "Send Message"}
