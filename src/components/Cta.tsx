@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { LuPhoneCall } from "react-icons/lu";
 
 interface CtaProps {
@@ -39,29 +38,20 @@ export default function Cta({ heading, paragraph, classes }: CtaProps) {
         {paragraph}
       </p>
 
-      <div className="flex flex-col sm:flex-row gap-4 sm:w-fit mx-auto">
+      <div className="flex flex-col gap-4 w-fit mx-auto">
         <a
           href="tel:+447537149523"
-          className={`bg-fr-accent-one text-fr-white font-bold flex items-center justify-center gap-2 w-full sm:w-48 rounded-sm px-6 py-4 transition-colors duration-300 hover:bg-fr-accent-one-dark focus-visible:outline-2 focus-visible:outline-offset-4 ${
-            classes
-              ? "focus-visible:outline-fr-white"
-              : "focus-visible:outline-fr-primary"
-          }`}
+          aria-label="Call First Response Drainage on 07537 149523"
+          className="inline-flex items-center justify-center gap-3 w-full max-w-80 min-h-14 rounded-sm px-6 py-4 bg-fr-accent-one text-fr-white text-lg font-bold tracking-tight ring-1 ring-inset ring-fr-white hover:bg-fr-primary-dark focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-fr-white motion-safe:transition-colors duration-300"
         >
-          <LuPhoneCall aria-hidden="true" className="shrink-0" size={16} />
-          07537 149523
+          <LuPhoneCall className="mt-1 shrink-0" size={16} aria-hidden="true" />
+          Call 07537 149523
         </a>
-
-        <Link
-          href="/contact"
-          className={`flex items-center justify-center w-full sm:w-48 text-center rounded-sm px-6 py-4 font-bold ring-2 ring-inset transition-colors duration-300 focus-visible:outline-2 focus-visible:outline-offset-4 ${
-            classes
-              ? "text-fr-white ring-fr-white hover:ring-fr-accent-two hover:text-fr-accent-two focus-visible:outline-fr-white"
-              : "text-fr-primary ring-fr-primary hover:bg-fr-primary hover:text-fr-white focus-visible:outline-fr-primary"
-          }`}
+        <p
+          className={`text-center max-w-80 text-sm w-full ${classes ? "text-fr-white" : "text-fr-primary"}`}
         >
-          Request a Callout
-        </Link>
+          Available 24/7 &#183; No call out fees
+        </p>
       </div>
     </section>
   );

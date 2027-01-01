@@ -1,4 +1,3 @@
-import Link from "next/link";
 import Cta from "@/components/Cta";
 import Reasons from "@/components/Reasons";
 import Scrollbar from "@/components/Scrollbar";
@@ -56,20 +55,7 @@ export default async function DrainageServicesPage() {
           <a
             href="tel:+447537149523"
             aria-label="Call First Response Drainage on 07537 149523"
-            // className="flex gap-x-2 place-content-center w-full font-bold text-fr-white transition-colors duration-300 bg-fr-accent-one px-6 py-4 rounded-sm h-fit hover:bg-fr-accent-one-dark ring-1 ring-inset ring-fr-white max-w-80 tracking-tight"
-            className="
-  inline-flex items-center justify-center gap-3
-  w-full max-w-80 min-h-14
-  rounded-sm px-6 py-4
-  bg-fr-accent-one text-fr-white
-  text-lg font-bold tracking-tight
-  ring-1 ring-inset ring-fr-white
-  hover:bg-fr-primary-dark
-  focus-visible:outline-2
-  focus-visible:outline-offset-4
-  focus-visible:outline-fr-white
-  motion-safe:transition-colors duration-300
-"
+            className=" inline-flex items-center justify-center gap-3 w-full max-w-80 min-h-14 rounded-sm px-6 py-4 bg-fr-accent-one text-fr-white text-lg font-bold tracking-tight ring-1 ring-inset ring-fr-white hover:bg-fr-primary-dark focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-fr-white motion-safe:transition-colors duration-300"
           >
             <LuPhoneCall
               className="mt-1 shrink-0"
@@ -82,18 +68,6 @@ export default async function DrainageServicesPage() {
             Available 24/7 &#183; No call out fees
           </p>
         </div>
-        {/* <Link
-          href="/contact"
-          className="text-fr-white bg-fr-accent-one px-8 py-4 rounded-sm block mb-6 w-fit font-bold hover:bg-fr-accent-one-mid transition-colors duration-300 cursor-pointer sm:mx-auto"
-        >
-          Request a Callout
-        </Link>
-        <a
-          href="tel:+447537149523"
-          className="text-fr-accent-two font-bold text-xl hover:text-fr-white w-fit transition-colors duration-150 sm:mx-auto block"
-        >
-          Call today on 07537149523
-        </a> */}
       </section>
       <Scrollbar items={serviceBenefits} className="bg-fr-primary-dark py-2" />
       <ServicesSlider
