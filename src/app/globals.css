@@ -72,3 +72,10 @@ p {
     bottom: 8px;
   }
 }
+
+/* new header class */
+@media (width < 64rem) {
+  html {
+    scroll-padding-top: 6rem;
+  }
+}
